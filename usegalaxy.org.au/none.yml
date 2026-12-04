@@ -2,8 +2,8 @@ tools:
 - name: amrfinderplus_data_manager_build
   owner: iuc
   revisions:
-  - 592ef3959907
   - a5921c09b7b7
+  - 592ef3959907
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: blast_datatypes
@@ -34,21 +34,21 @@ tools:
   owner: iuc
   revisions:
   - 24a7f2bd7ef5
-  - f9189d4d22b8
-  - d74850cf4e42
-  - 97b1b5ad1cda
-  - baceff842902
   - 3e73c97f025d
+  - d74850cf4e42
+  - baceff842902
   - adfd6bf710bd
+  - f9189d4d22b8
+  - 97b1b5ad1cda
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: data_manager_bowtie2_index_builder
   owner: devteam
   revisions:
   - 83da94c0e4a6
+  - 9dd107db92c2
   - 6754002631cd
   - 1586b111d2a3
-  - 9dd107db92c2
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: data_manager_build_bracken_database
@@ -66,31 +66,31 @@ tools:
 - name: data_manager_build_kraken2_database
   owner: iuc
   revisions:
-  - 2f27f3b86827
   - ed1518ce2237
-  - 1e34d2e3d285
-  - 13851aefa67a
-  - 8c533e19b697
-  - 19f0b8b9a118
+  - 2f27f3b86827
+  - 201eff2131d6
+  - 19b6a2f0dbe2
   - e4b4837f06f5
   - 54871a78828e
-  - 19b6a2f0dbe2
-  - 201eff2131d6
   - e9ee4d074d5d
+  - 19f0b8b9a118
+  - 8c533e19b697
+  - 1e34d2e3d285
+  - 13851aefa67a
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: data_manager_bwa_mem2_index_builder
   owner: iuc
   revisions:
-  - 62d6a9024b3c
   - a89d803c8b29
+  - 62d6a9024b3c
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: data_manager_bwa_mem_index_builder
   owner: devteam
   revisions:
-  - 9e993022c762
   - 966d4de7bf2d
+  - 9e993022c762
   - 46066df8813d
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -103,8 +103,8 @@ tools:
 - name: data_manager_cat
   owner: iuc
   revisions:
-  - 472dabcb03bf
   - 74af283d8ebd
+  - 472dabcb03bf
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: data_manager_clair3_models
@@ -116,9 +116,9 @@ tools:
 - name: data_manager_dada2
   owner: iuc
   revisions:
-  - 48a42ca61006
   - 0181efacb40a
   - 5711fc06a63e
+  - 48a42ca61006
   - 38ccd4589990
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -132,29 +132,29 @@ tools:
 - name: data_manager_eggnog_mapper_abspath
   owner: galaxyp
   revisions:
-  - fcb8bdd124f4
   - 81a286e4c5a2
+  - fcb8bdd124f4
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: data_manager_fetch_busco
   owner: iuc
   revisions:
-  - 6136ac58acab
   - 304873c2530b
-  - 15b97817550a
+  - 6136ac58acab
   - 9bf515b77ff5
-  - 709faa13c793
   - 2b4526fdf7fb
+  - 15b97817550a
   - 8ef19ca5d289
+  - 709faa13c793
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: data_manager_fetch_genome_dbkeys_all_fasta
   owner: devteam
   revisions:
-  - 4a82d1157b14
-  - b1bc53e9bbc5
-  - 4d3eff1bc421
   - 7e9b2f60c9e1
+  - 4d3eff1bc421
+  - b1bc53e9bbc5
+  - 4a82d1157b14
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: data_manager_fetch_ncbi_taxonomy
@@ -179,10 +179,10 @@ tools:
 - name: data_manager_gemini_database_downloader
   owner: iuc
   revisions:
+  - 172815da3d41
   - 27a6a256cd23
   - b4b2b284230a
   - 52b6a4d98009
-  - 172815da3d41
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: data_manager_gtdbtk_database_installer
@@ -197,10 +197,10 @@ tools:
 - name: data_manager_hisat2_index_builder
   owner: iuc
   revisions:
+  - d74c740bdb25
   - e4f36467bb51
   - d210e1f185bd
   - 596dfee9e3bc
-  - d74c740bdb25
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: data_manager_humann2_database_downloader
@@ -212,23 +212,23 @@ tools:
 - name: data_manager_humann_database_downloader
   owner: iuc
   revisions:
-  - 87febc68b45b
   - fea85c467896
   - 19bbd19b74b3
+  - 87febc68b45b
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: data_manager_interproscan
   owner: iuc
   revisions:
-  - 0df47f8552f6
   - 7776cb18fdf8
+  - 0df47f8552f6
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: data_manager_kallisto_index_builder
   owner: iuc
   revisions:
-  - 4c7ebbad42cf
   - 15c2fc266540
+  - 4c7ebbad42cf
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: data_manager_mash_sketch_builder
@@ -246,13 +246,13 @@ tools:
 - name: data_manager_metaphlan_database_downloader
   owner: iuc
   revisions:
-  - 4ba60cb14cb0
-  - 2c22b676ec46
-  - 2c61c30a57e7
-  - 0cb27ea69dc1
-  - 5fe20c915fa6
-  - 9c43baa60906
   - d8dc037e3c13
+  - 2c61c30a57e7
+  - 5fe20c915fa6
+  - 0cb27ea69dc1
+  - 2c22b676ec46
+  - 9c43baa60906
+  - 4ba60cb14cb0
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: data_manager_mitos
@@ -273,10 +273,10 @@ tools:
 - name: data_manager_pangolearn
   owner: iuc
   revisions:
-  - ed7a967cb11b
-  - 6e24e79d3d69
   - df30a2f1db55
+  - ed7a967cb11b
   - 29c738066906
+  - 6e24e79d3d69
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: data_manager_pharokka
@@ -294,10 +294,10 @@ tools:
 - name: data_manager_sam_fasta_index_builder
   owner: devteam
   revisions:
+  - ad90c2da4f38
+  - 1decaa640ada
   - 3e4d45aca422
   - defd3e9ddd2d
-  - 1decaa640ada
-  - ad90c2da4f38
   - 1865e693d8b2
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -305,8 +305,8 @@ tools:
   owner: iuc
   revisions:
   - def511e8e005
-  - d107d20dc6bd
   - c3cdca7f40a2
+  - d107d20dc6bd
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: data_manager_sortmerna_database_downloader
@@ -319,10 +319,10 @@ tools:
   owner: iuc
   revisions:
   - d63c1442407f
-  - 7e9d81e30fba
-  - 71c994a11f71
-  - c520a52b5174
   - 64deddb6a8ec
+  - c520a52b5174
+  - 71c994a11f71
+  - 7e9d81e30fba
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: data_manager_sylph_tax_database
@@ -392,8 +392,8 @@ tools:
 - name: overlay_segmentation_mask
   owner: imgteam
   revisions:
-  - 22e573b7dcb1
   - 8ad39f493587
+  - 22e573b7dcb1
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: package_atlas_3_10
@@ -862,10 +862,10 @@ tools:
 - name: salsa
   owner: iuc
   revisions:
-  - ab5b7f6b7198
+  - 58a870ef434c
   - ba7b0f11e470
   - 9a22227bb6d0
-  - 58a870ef434c
+  - ab5b7f6b7198
   - f77f7a7f3b83
   tool_panel_section_label: None
   tool_shed_url: toolshed.g2.bx.psu.edu

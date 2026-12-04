@@ -8,57 +8,57 @@ tools:
 - name: cutadapt
   owner: lparsons
   revisions:
-  - c0b2c2e39c9c
-  - c4b82dce8335
   - fe74900d6dc7
-  - 44e2cc14f75b
-  - b1c926deaa2d
-  - 5eb7e84243f2
+  - 4e5056fefd88
   - e075c7e866d1
-  - de6cebe3c043
-  - c5e2e5902201
-  - 288f97432497
-  - 8665bcc8b847
-  - 8e264b67a8c0
-  - 5915ea1ec9b1
-  - 660cffd8d92a
+  - b1c926deaa2d
+  - 44e2cc14f75b
   - c053d4cad713
   - e4691e1589d3
-  - 48f587c13075
-  - 4e5056fefd88
-  - 80766b36005d
+  - c0b2c2e39c9c
+  - 5eb7e84243f2
+  - 660cffd8d92a
   - 093678460093
-  - 64172f1c1202
-  - 8c0175e03cee
   - 135b80fb1ac2
-  - 5d00fd7847eb
+  - 5915ea1ec9b1
+  - 48f587c13075
+  - 8665bcc8b847
+  - 8e264b67a8c0
   - f6168dd17f82
+  - 5d00fd7847eb
+  - 64172f1c1202
+  - c5e2e5902201
+  - c4b82dce8335
+  - 288f97432497
   - 49370cb85f0f
+  - 8c0175e03cee
+  - de6cebe3c043
+  - 80766b36005d
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: falco
   owner: iuc
   revisions:
-  - f48b35baf365
   - 46192706f470
-  - 219ffa24f789
   - 959a14c1f2dd
+  - f48b35baf365
+  - 219ffa24f789
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fasta_clipping_histogram
   owner: devteam
   revisions:
-  - f666895cbebd
   - d7e53c58ba0a
+  - f666895cbebd
   - 9db07fd39f85
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fasta_compute_length
   owner: devteam
   revisions:
+  - 5cbde03c1103
   - de2db1bdfbf8
   - 7d37cfda8e00
-  - 5cbde03c1103
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fasta_concatenate_by_species
@@ -76,71 +76,71 @@ tools:
 - name: fasta_formatter
   owner: devteam
   revisions:
+  - 859422bcb689
   - 59a3ca730b16
   - 9457a20156db
-  - 859422bcb689
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fasta_merge_files_and_filter_unique_sequences
   owner: galaxyp
   revisions:
-  - 2904d46167da
   - f546e7278f04
+  - 2904d46167da
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fasta_nucleotide_changer
   owner: devteam
   revisions:
-  - dac07dd4fbd7
   - ec0b5076173a
   - f81d4362b6c1
+  - dac07dd4fbd7
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fasta_stats
   owner: iuc
   revisions:
-  - 9c620a950d3a
-  - 0dbb995c7d35
-  - 56022eb50bbd
   - cd0874854f51
+  - 56022eb50bbd
+  - 0dbb995c7d35
+  - 9c620a950d3a
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastp
   owner: iuc
   revisions:
-  - c59d48774d03
-  - 25c59c0ceb55
+  - bca43867b6f4
+  - ecb9f4854617
+  - dbfc505896e9
+  - 8b1ff0343492
+  - 36be11c58dac
+  - 480ddbd12a03
+  - 1d8fe9bc4cb0
+  - 1c183b0a6cfd
+  - b2e9a56e5259
+  - 65b93b623c77
+  - dbf9c561ef29
+  - ff33957bf802
+  - 4557b2da9e7f
+  - 4990e6f1348f
   - f875da9d433c
   - 68386e630362
-  - 4990e6f1348f
-  - 1d8fe9bc4cb0
-  - bca43867b6f4
-  - dbfc505896e9
-  - 10678d49d39e
-  - 36be11c58dac
-  - ff33957bf802
-  - 8b1ff0343492
-  - 65b93b623c77
-  - 480ddbd12a03
-  - d60c3f704da0
-  - b2e9a56e5259
-  - dbf9c561ef29
-  - 4557b2da9e7f
-  - 1c183b0a6cfd
-  - e25816738ef3
-  - ecb9f4854617
+  - 25c59c0ceb55
   - 281054a26e41
+  - d60c3f704da0
   - a626e8c0e1ba
+  - e25816738ef3
+  - 10678d49d39e
+  - c59d48774d03
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastplong
   owner: iuc
   revisions:
-  - 085d03d88643
-  - 8d31d5da8662
+  - 0a4456785b0a
   - 1d34936d4497
   - e10002e5a05f
-  - 0a4456785b0a
+  - 085d03d88643
+  - 8d31d5da8662
   - e047516c73de
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -148,96 +148,96 @@ tools:
   owner: devteam
   revisions:
   - b05e39b9c170
-  - f1dc2a761c30
-  - b1688ee63a38
   - 9115b978ce10
+  - b1688ee63a38
+  - f1dc2a761c30
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastq_filter
   owner: devteam
   revisions:
-  - '144275714590'
-  - ff7d49ec777f
-  - 10b75444feae
   - 81a9090d6df3
+  - '144275714590'
+  - 10b75444feae
   - 242f90a25c1d
+  - ff7d49ec777f
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastq_groomer
   owner: devteam
   revisions:
-  - e9f8633db0a2
-  - 47e5dbc3e790
-  - 8611b80a14d6
-  - 10d4df6a9d94
   - ed6b5c0c1e8d
+  - 10d4df6a9d94
+  - 47e5dbc3e790
+  - e9f8633db0a2
+  - 8611b80a14d6
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastq_manipulation
   owner: devteam
   revisions:
-  - e06d41f3ed3e
-  - 7861f3b10c68
-  - 5b87038565bb
   - 8a2a1f60d8a9
   - e30352e889fe
+  - 7861f3b10c68
+  - e06d41f3ed3e
+  - 5b87038565bb
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastq_masker_by_quality
   owner: devteam
   revisions:
   - 4b54f901d193
-  - 9282652e7234
   - 4e1d64e6385f
   - 9dfda4e310ed
+  - 9282652e7234
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastq_paired_end_deinterlacer
   owner: devteam
   revisions:
+  - 33e27e311d03
+  - f3936d0632cb
   - 523c2aff0376
   - 03d57fea6482
   - c48cf4699be7
-  - f3936d0632cb
-  - 33e27e311d03
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastq_paired_end_interlacer
   owner: devteam
   revisions:
-  - b41c2c1bcfbf
-  - 3e396e702cea
   - 060e4a536555
-  - acb5090e281f
   - 2ccb8dcabddc
+  - 3e396e702cea
+  - acb5090e281f
+  - b41c2c1bcfbf
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastq_paired_end_joiner
   owner: devteam
   revisions:
-  - 791e195810ad
-  - 09a2199cd356
   - 8d958759cf2a
-  - c885369b207b
+  - 791e195810ad
   - 115f6bb3ae79
+  - 09a2199cd356
+  - c885369b207b
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastq_paired_end_splitter
   owner: devteam
   revisions:
-  - 83936df70226
-  - e39cc71d3ed6
   - 397dc333436b
-  - 7fafac615aa1
   - 249c8393f2d4
   - 35e38452bb3f
+  - e39cc71d3ed6
+  - 83936df70226
+  - 7fafac615aa1
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastq_quality_converter
   owner: devteam
   revisions:
-  - 74db4cffab1f
   - e4634c67ee8d
+  - 74db4cffab1f
   - 54053ea6c77e
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -245,17 +245,17 @@ tools:
   owner: devteam
   revisions:
   - e4c69443362d
-  - b1cea1b2fcd0
-  - f0e7deab6518
   - f86c27295151
+  - f0e7deab6518
+  - b1cea1b2fcd0
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastq_trimmer
   owner: devteam
   revisions:
-  - 8b70bb07960c
   - f0b18efb97f1
   - b63b2bfb3ea3
+  - 8b70bb07960c
   - 33794bdb7fe0
   - fe86fb89562d
   tool_panel_section_label: FASTA/FASTQ
@@ -263,71 +263,71 @@ tools:
 - name: fastqtofasta
   owner: devteam
   revisions:
+  - 4a3e93647a4e
   - 297962e79f39
   - ac3fed111eb6
-  - 4a3e93647a4e
   - 5e0a8c02887c
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastx_artifacts_filter
   owner: devteam
   revisions:
-  - d5e9e83cd3d8
-  - 016529f651dc
-  - 567d5b3c52b1
   - 09070cacefd8
+  - 567d5b3c52b1
+  - 016529f651dc
+  - d5e9e83cd3d8
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastx_barcode_splitter
   owner: devteam
   revisions:
-  - 4bedca26c133
   - 8abdedf55101
+  - 4bedca26c133
   - 456be35b3f1b
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastx_clipper
   owner: devteam
   revisions:
-  - bdf1ce174e39
-  - 5bd863921cc5
-  - cb1e251cac37
   - 736b8f6ee456
+  - cb1e251cac37
+  - 5bd863921cc5
+  - bdf1ce174e39
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastx_collapser
   owner: devteam
   revisions:
-  - cd11b0508361
   - 421f0af4ee95
   - 7ce1891db6f5
+  - cd11b0508361
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastx_renamer
   owner: devteam
   revisions:
   - 3599f5451ee2
-  - b29d37ca9e41
-  - e39e3016fbe1
   - 02f8a17a4ebd
+  - e39e3016fbe1
+  - b29d37ca9e41
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastx_reverse_complement
   owner: devteam
   revisions:
   - e246088b6e34
-  - 0c2907307ba4
   - b3c10a950efa
+  - 0c2907307ba4
   - 6027ef51ef91
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastx_trimmer
   owner: devteam
   revisions:
-  - 61b4cedc8934
-  - cac2c7cba460
   - 547e8d00f11c
   - 377ac2829eac
+  - 61b4cedc8934
+  - cac2c7cba460
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hifiadapterfilt
@@ -339,29 +339,29 @@ tools:
 - name: ncbi_fcs_gx
   owner: iuc
   revisions:
+  - 04036a60676b
   - 5fe428757fab
   - 2559b7ce2114
-  - 04036a60676b
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: pear
   owner: iuc
   revisions:
-  - 037f0acc7830
   - f69501361cec
-  - 2f804526f5fd
+  - 037f0acc7830
   - b4c6f054210a
+  - 2f804526f5fd
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: rdeval
   owner: richard-burhans
   revisions:
-  - 058bb29e28ba
+  - f0409baac2cd
   - 37d67c252fed
   - fdad714d7caf
-  - f0409baac2cd
   - 280f0db52654
   - df19b13caeb8
+  - 058bb29e28ba
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: seq_select_by_id
@@ -374,159 +374,159 @@ tools:
 - name: seqkit_fx2tab
   owner: iuc
   revisions:
-  - 35136ed940a1
   - 2fa2353fe3ab
-  - 23adecaeb039
   - b91a71153b2f
   - 654a2f089252
-  - 787885938baa
   - 13e101f5bb5d
+  - 787885938baa
+  - 35136ed940a1
   - 0d3b2a85231e
+  - 23adecaeb039
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: seqkit_head
   owner: iuc
   revisions:
-  - f56a47e4cc93
-  - 3c0120a0e35c
+  - 943f34336731
+  - 05a4f8b12d8a
   - 934165d1f733
   - fb7b676906e7
-  - 828c12493256
-  - 05a4f8b12d8a
-  - 943f34336731
+  - f56a47e4cc93
   - 6fb76225bdb1
+  - 828c12493256
+  - 3c0120a0e35c
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: seqkit_locate
   owner: iuc
   revisions:
+  - 571e6933e972
   - 54e818ea7c4d
+  - 4cc0348746a6
+  - be1ccfa4abaf
   - da7af338cf11
   - e565ba1ddce4
-  - 7cb74b5d4185
-  - be1ccfa4abaf
   - fe7a1e57a6cf
-  - 571e6933e972
-  - 4cc0348746a6
+  - 7cb74b5d4185
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: seqkit_sort
   owner: iuc
   revisions:
-  - 9ba18868a990
-  - 3dc878f71e4d
   - d5eedce89efd
-  - 46281f14fcb0
-  - 01b1d8c7c031
   - ead1f2428d47
-  - 14f7ceef5579
-  - 61eb4cfc7313
-  - 1eb673a442d1
+  - 01b1d8c7c031
   - fdc21382376d
+  - 61eb4cfc7313
+  - 14f7ceef5579
+  - 3dc878f71e4d
+  - 1eb673a442d1
+  - 9ba18868a990
+  - 46281f14fcb0
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: seqkit_stats
   owner: iuc
   revisions:
-  - 0a2a529e24e3
   - 812705bcf39c
-  - 70b975dca7b4
-  - fe1ae2ebf63d
-  - b9297580f1e0
-  - e48648aabfae
   - 3d6d1121a427
-  - a89d0059d1d7
+  - b9297580f1e0
   - cfa0fe8978a3
+  - 0a2a529e24e3
+  - e48648aabfae
+  - fe1ae2ebf63d
+  - a89d0059d1d7
   - 24107542edff
+  - 70b975dca7b4
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: seqkit_translate
   owner: iuc
   revisions:
-  - b441f51f88b7
-  - d35d114c26a7
+  - 0e0b003c711f
   - f917a77055f5
   - 0c011189b47e
   - 85f4ec11debb
-  - 0d9d8de82304
+  - d35d114c26a7
   - c669e8550c46
-  - 0e0b003c711f
+  - b441f51f88b7
+  - 0d9d8de82304
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: seqtk
   owner: iuc
   revisions:
   - a019807f4e67
-  - c8fb17965c7d
   - 4b494533146a
   - 3da72230c066
+  - c8fb17965c7d
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: trimmomatic
   owner: pjbriggs
   revisions:
-  - dfa082f84068
   - 51b771646466
+  - dfa082f84068
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: ucsc_fasplit
   owner: iuc
   revisions:
-  - bf04bd405d5b
   - 1add611a6018
-  - d3f58a0dc09d
-  - aa95d55b672f
   - 71f649c23021
+  - aa95d55b672f
+  - bf04bd405d5b
+  - d3f58a0dc09d
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: umi_tools_count
   owner: iuc
   revisions:
-  - b557acca0b56
-  - 24013bf85a6f
-  - a535cf1e5da4
-  - 8250ea3a1501
-  - 71ad4a56c40c
   - e654095ab143
+  - a535cf1e5da4
+  - 24013bf85a6f
+  - b557acca0b56
+  - 71ad4a56c40c
   - 43bcc103b1e9
+  - 8250ea3a1501
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: umi_tools_dedup
   owner: iuc
   revisions:
+  - f1d33e4c7bd8
   - c5a2ee07c4e1
   - 6ec3233f30a6
-  - f1d33e4c7bd8
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: umi_tools_extract
   owner: iuc
   revisions:
-  - 9fa7803d1c51
   - f3759eec3018
-  - 6a675c3aa610
-  - 828dba98cdb4
-  - 7accf7407811
   - 158e9e91b9fc
+  - 828dba98cdb4
+  - 27ac32a22ad2
+  - 6a675c3aa610
   - 015cf18f4a15
   - 7a7e33d28f62
-  - 27ac32a22ad2
+  - 7accf7407811
+  - 9fa7803d1c51
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: umi_tools_group
   owner: iuc
   revisions:
-  - 428735be9764
   - d6255614afd7
   - a827e3a209fa
+  - 428735be9764
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: umi_tools_whitelist
   owner: iuc
   revisions:
-  - 4c8a1c7d3608
-  - 953b4821b183
   - f19dee633d4a
   - e4e12f0b3af1
+  - 953b4821b183
+  - 4c8a1c7d3608
   tool_panel_section_label: FASTA/FASTQ
   tool_shed_url: toolshed.g2.bx.psu.edu
