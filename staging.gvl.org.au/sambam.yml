@@ -2,12 +2,12 @@ tools:
 - name: bam_to_sam
   owner: devteam
   revisions:
-  - 132036f92aa3
-  - 88eedb4abea0
+  - 2b7acdca5fe1
   - 10184eaa85fc
+  - 88eedb4abea0
+  - 132036f92aa3
   - 69aa7277b44c
   - 3c661e57a88f
-  - 2b7acdca5fe1
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: bam_to_sam
@@ -19,12 +19,12 @@ tools:
 - name: bamtools_filter
   owner: devteam
   revisions:
-  - 62e4d6cdbaa7
   - 108db6635177
   - cb20f99fd45b
-  - 1dfd95ee241e
   - 993b19f20c76
+  - 1dfd95ee241e
   - 47db0f26ca31
+  - 62e4d6cdbaa7
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: bamtools_filter
@@ -36,16 +36,16 @@ tools:
 - name: bamtools_split_mapped
   owner: iuc
   revisions:
-  - fa7b5520ae53
   - 90af4f8f59af
+  - fa7b5520ae53
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: bamtools_split_paired
   owner: iuc
   revisions:
-  - 75d5afa09972
   - 5325e44297b9
   - c5f04783750e
+  - 75d5afa09972
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: bamtools_split_ref
@@ -58,9 +58,9 @@ tools:
 - name: bamtools_split_tag
   owner: iuc
   revisions:
-  - a0014762e2ee
   - e30af4e78cd3
   - e9b9c489aacc
+  - a0014762e2ee
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: bamtools
@@ -86,18 +86,18 @@ tools:
 - name: mosdepth
   owner: iuc
   revisions:
-  - 2fe966f8532e
-  - ab04d9a08de8
   - 4413217d872c
   - 5854d0da92b4
   - b1a8d09e5a82
+  - ab04d9a08de8
+  - 2fe966f8532e
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: pileup_interval
   owner: devteam
   revisions:
-  - ef11139d4545
   - 9c1c0b947e46
+  - ef11139d4545
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: pileup_interval
@@ -115,11 +115,11 @@ tools:
 - name: qualimap_bamqc
   owner: iuc
   revisions:
-  - 30a201c9c310
   - 19ece8afbaab
-  - 950ea24d0079
   - e7fd6754d093
   - 5f8e69cc4c6e
+  - 950ea24d0079
+  - 30a201c9c310
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: qualimap_bamqc
@@ -131,9 +131,9 @@ tools:
 - name: qualimap_multi_bamqc
   owner: iuc
   revisions:
-  - e38af83df163
-  - edec46248555
   - 17b35d23731f
+  - edec46248555
+  - e38af83df163
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: qualimap_multi_bamqc
@@ -158,17 +158,17 @@ tools:
 - name: sam_pileup
   owner: devteam
   revisions:
-  - 890d97772e2a
   - a3b4ad6858ff
+  - 890d97772e2a
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: sam_to_bam
   owner: devteam
   revisions:
-  - cf1ffd88f895
-  - 0e60e2dd20af
   - 8886b95d2956
   - 72b8a3614802
+  - 0e60e2dd20af
+  - cf1ffd88f895
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: sam_to_bam
@@ -211,8 +211,8 @@ tools:
   owner: devteam
   revisions:
   - dc6ff68ea5e8
-  - 56c31114ad4a
   - 649a225999a5
+  - 56c31114ad4a
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: samtools_ampliconclip
@@ -224,13 +224,13 @@ tools:
 - name: samtools_bedcov
   owner: devteam
   revisions:
-  - 09652022e285
-  - 6856f8a01905
   - cc01c0658f6c
   - 9149ad20699a
   - 762f63d4e25d
-  - 46c6639921f1
   - 12749212f61b
+  - 6856f8a01905
+  - 09652022e285
+  - 46c6639921f1
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: samtools_bedcov
@@ -242,13 +242,13 @@ tools:
 - name: samtools_calmd
   owner: devteam
   revisions:
-  - 26a85f18dc69
+  - 06dc50b7b711
   - 92ec40abcdcf
+  - 33208952b99d
+  - 26a85f18dc69
   - 3d5853a84711
   - 26b4f9f98aca
-  - 33208952b99d
   - 22c2ab33cec9
-  - 06dc50b7b711
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: samtools_calmd
@@ -260,9 +260,9 @@ tools:
 - name: samtools_coverage
   owner: iuc
   revisions:
-  - f4f7f632815d
-  - ddbd49b892e5
   - c4ff13d2aab3
+  - ddbd49b892e5
+  - f4f7f632815d
   - 5160be5d088f
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -277,14 +277,14 @@ tools:
 - name: samtools_fastx
   owner: iuc
   revisions:
-  - 720217c23995
-  - 66e23b11feae
-  - 4bde991b8037
-  - 9038311ed624
   - a8d69aee190e
   - 491037bfc0d2
-  - b906586a6596
+  - 66e23b11feae
+  - 9038311ed624
+  - 4bde991b8037
   - b3d99709fe1a
+  - b906586a6596
+  - 720217c23995
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: samtools_fastx
@@ -296,24 +296,24 @@ tools:
 - name: samtools_fixmate
   owner: iuc
   revisions:
-  - 2f395ebff85f
   - d2df79922531
-  - 68a116f469db
   - e5ece8fa99de
   - c05afbeaf42d
+  - 2f395ebff85f
+  - 68a116f469db
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: samtools_flagstat
   owner: devteam
   revisions:
-  - fe34990e5ce7
-  - fbc6c28a5b14
-  - 22970df7a40e
-  - a0d8e49a018c
-  - 3ed3e1146308
   - fefd89ab563c
   - db17d5321bad
   - cc61ade70eb8
+  - 3ed3e1146308
+  - a0d8e49a018c
+  - 22970df7a40e
+  - fbc6c28a5b14
+  - fe34990e5ce7
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: samtools_flagstat
@@ -325,14 +325,14 @@ tools:
 - name: samtools_idxstats
   owner: devteam
   revisions:
+  - c9d9f721a568
+  - 13aad5cb9be4
+  - 7def34e6cf4d
   - 88b8c2916784
+  - 7a6034296ae9
+  - 811fc2d75ad4
   - fa5d3e61e429
   - 5c25c98e2a88
-  - 7def34e6cf4d
-  - 7a6034296ae9
-  - 13aad5cb9be4
-  - c9d9f721a568
-  - 811fc2d75ad4
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: samtools_idxstats
@@ -344,8 +344,8 @@ tools:
 - name: samtools_markdup
   owner: iuc
   revisions:
-  - 40fa6c240105
   - 56fb540810ce
+  - 40fa6c240105
   - a389f74c3630
   - 229ba92a3b55
   tool_panel_section_label: SAM/BAM
@@ -353,26 +353,26 @@ tools:
 - name: samtools_merge
   owner: iuc
   revisions:
-  - b40e2d865d52
-  - 740ce0a18f0d
-  - 65a38e8c8e2a
-  - cae2794d2deb
   - 36677f429310
-  - c8bc9d08b0e3
+  - b40e2d865d52
   - a7617eb92baf
+  - c8bc9d08b0e3
+  - 740ce0a18f0d
+  - cae2794d2deb
+  - 65a38e8c8e2a
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: samtools_mpileup
   owner: devteam
   revisions:
-  - 0668270db5ba
-  - 32f6fffbc3e9
-  - b61f5d6a7f25
-  - 583abf29fc8e
-  - 7df230bec125
-  - fa7ad9b89f4a
   - 9da0311ab1dd
   - 329deb17a9f7
+  - 583abf29fc8e
+  - 0668270db5ba
+  - b61f5d6a7f25
+  - fa7ad9b89f4a
+  - 32f6fffbc3e9
+  - 7df230bec125
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: samtools_mpileup
@@ -385,8 +385,8 @@ tools:
   owner: devteam
   revisions:
   - b5c3b1856370
-  - 1e5880498f52
   - 2f901e9402dd
+  - 1e5880498f52
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: samtools_phase
@@ -398,14 +398,14 @@ tools:
 - name: samtools_reheader
   owner: devteam
   revisions:
+  - 2899e5b8c52a
+  - df41198e970c
   - 2b901d1b7aef
-  - db000c6007a0
-  - bb8cfc6f6e0c
+  - 2d7f0d455ad4
   - 85e38b31e8b3
   - 30388d878f81
-  - df41198e970c
-  - 2d7f0d455ad4
-  - 2899e5b8c52a
+  - bb8cfc6f6e0c
+  - db000c6007a0
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: samtools_reheader
@@ -423,13 +423,13 @@ tools:
 - name: samtools_slice_bam
   owner: devteam
   revisions:
-  - adc4ed59d82b
-  - fea1a167b822
+  - 344fc91e1bfd
+  - c4325d32b1a2
   - 32e29dd08b1a
   - a4a10c7924d1
-  - c4325d32b1a2
-  - 344fc91e1bfd
   - b8beef827165
+  - fea1a167b822
+  - adc4ed59d82b
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: samtools_slice_bam
@@ -443,11 +443,11 @@ tools:
   revisions:
   - 9ede25e390ff
   - e613c1ad4c4c
-  - cab3f8d35989
   - 6c2c1836728b
   - d54a4df48867
-  - 2ce517eb9af2
+  - cab3f8d35989
   - f2f2650aeade
+  - 2ce517eb9af2
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: samtools_sort
@@ -460,11 +460,11 @@ tools:
   owner: devteam
   revisions:
   - bd850490c7f1
-  - bcedabb53ddf
   - 135c85f4cfaf
-  - 5d9ae78f34d3
-  - 3d9c6d1d0b9c
+  - bcedabb53ddf
   - 818030fa6bbf
+  - 3d9c6d1d0b9c
+  - 5d9ae78f34d3
   - b7f7826ef1cd
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -477,14 +477,14 @@ tools:
 - name: samtools_stats
   owner: devteam
   revisions:
-  - 5a08c09b9311
-  - 57934e90e27c
+  - 541082d03bef
   - 24c5d43cb545
-  - 1cc79f49b8d5
   - 3a0efe14891f
+  - 1cc79f49b8d5
   - 145f6d74ff5e
   - e221fe58c2f5
-  - 541082d03bef
+  - 57934e90e27c
+  - 5a08c09b9311
   - 1ed8ed887035
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -497,18 +497,18 @@ tools:
 - name: samtools_view
   owner: iuc
   revisions:
-  - 2dce91e11ca7
   - c370440f901e
-  - 5ec526530725
   - 32dc5f781059
-  - 0dbf49c414ae
-  - 350bbc5c2ffd
+  - 5ec526530725
   - 48bbbcb692ce
-  - bf328cec6a42
-  - 6be888be75f9
+  - 2dce91e11ca7
   - 5826298f6a73
-  - b01db2684fa5
+  - 0dbf49c414ae
   - b72793637686
+  - bf328cec6a42
+  - b01db2684fa5
+  - 350bbc5c2ffd
+  - 6be888be75f9
   tool_panel_section_label: SAM/BAM
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: samtools_view
