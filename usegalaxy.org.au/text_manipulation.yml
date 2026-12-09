@@ -30,14 +30,14 @@ tools:
   owner: devteam
   revisions:
   - 02026300aa45
-  - 464b9305180e
-  - 6595517c2dd8
-  - 13b6f0007d9e
-  - aff5135563c6
   - 9cd341095afd
   - b6236eb1a50b
   - 6e8d94597139
+  - aff5135563c6
+  - 6595517c2dd8
+  - 13b6f0007d9e
   - be25c075ed54
+  - 464b9305180e
   tool_panel_section_label: Text Manipulation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: column_remove_by_header
@@ -49,9 +49,9 @@ tools:
 - name: concatenate_multiple_datasets
   owner: artbio
   revisions:
-  - 3a4694d4354f
   - 6f54dc6b37da
   - 5b1b635232ed
+  - 3a4694d4354f
   tool_panel_section_label: Text Manipulation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: concatenate_multiple_datasets
@@ -75,18 +75,18 @@ tools:
 - name: diff
   owner: bgruening
   revisions:
-  - be2d899bf34a
   - 2dfd91f7b71d
+  - be2d899bf34a
   tool_panel_section_label: Text Manipulation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: filter_tabular
   owner: iuc
   revisions:
-  - 34d29339abab
-  - 9cc411a62277
   - 557ec8d7087d
-  - 37cde8134c6a
   - 26fc6cf774d4
+  - 37cde8134c6a
+  - 9cc411a62277
+  - 34d29339abab
   tool_panel_section_label: Text Manipulation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: gff3_rebase
@@ -104,9 +104,9 @@ tools:
 - name: jq
   owner: iuc
   revisions:
+  - 5ff75eb1a893
   - 4e62e523c2b6
   - 8c505f8f2977
-  - 5ff75eb1a893
   tool_panel_section_label: Text Manipulation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: merge_cols
@@ -119,22 +119,22 @@ tools:
 - name: query_tabular
   owner: iuc
   revisions:
-  - cf34c344508d
+  - 2e8f945f7285
+  - 83069b38aa85
+  - 1ea4e668bf73
+  - 623f3eb7aa48
+  - a8e9456dbead
   - 33d61c89fb8d
   - 3a6b78c39dca
-  - 623f3eb7aa48
-  - 83069b38aa85
-  - a8e9456dbead
-  - 2e8f945f7285
-  - 1ea4e668bf73
+  - cf34c344508d
   tool_panel_section_label: Text Manipulation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: regex_find_replace
   owner: galaxyp
   revisions:
-  - ae8c4b2488e7
   - 503bcd6ebe4b
   - 399da6b5ec21
+  - ae8c4b2488e7
   tool_panel_section_label: Text Manipulation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: replace_column_by_key_value_file
@@ -152,38 +152,38 @@ tools:
 - name: sqlite_to_tabular
   owner: iuc
   revisions:
-  - b722161a845a
-  - c4d18aa4ec4a
   - f768f6183386
+  - c4d18aa4ec4a
   - bce29ec10b78
+  - b722161a845a
   tool_panel_section_label: Text Manipulation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: table_compute
   owner: iuc
   revisions:
+  - 3bf5661c0280
   - 56a8da1f2243
-  - c656214aa052
   - 6fb9abd4a64a
   - 60ff16842fcd
-  - 3bf5661c0280
+  - c656214aa052
   tool_panel_section_label: Text Manipulation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: text_processing
   owner: bgruening
   revisions:
-  - 6073bb457ec0
-  - 3dc70b59608c
-  - 12615d397df7
-  - f46f0e4f75c4
-  - fbf99087e067
-  - c41d78ae5fee
-  - 86755160afbf
-  - 30b60202d990
   - d698c222f354
-  - ddf54b12c295
-  - 9ff72e942410
-  - 74a8bef53a00
+  - c41d78ae5fee
   - a6f147a050a2
+  - 74a8bef53a00
+  - 30b60202d990
+  - 3dc70b59608c
+  - fbf99087e067
+  - f46f0e4f75c4
+  - 86755160afbf
+  - 9ff72e942410
+  - 12615d397df7
+  - 6073bb457ec0
+  - ddf54b12c295
   - ab83aa685821
   tool_panel_section_label: Text Manipulation
   tool_shed_url: toolshed.g2.bx.psu.edu
