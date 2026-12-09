@@ -8,46 +8,46 @@ tools:
 - name: alevin
   owner: bgruening
   revisions:
-  - e32b215b7c04
-  - e4c01dcece8b
   - a8b6292cdffc
-  - b3aea985597c
-  - '528052085629'
-  - f2000bc73102
   - b0fe3e482cb7
+  - e32b215b7c04
+  - b3aea985597c
+  - e4c01dcece8b
+  - '528052085629'
   - ecb9ea6269ee
+  - f2000bc73102
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: anndata_export
   owner: iuc
   revisions:
-  - e1c3c2f2a834
+  - c0b037b12765
   - 87d9511249cf
-  - 7a6655aa6eb2
+  - f51a6988658d
   - 8b9bf8b5157a
+  - 707023fa62fe
+  - e1c3c2f2a834
+  - 4009b2de324d
   - ba87dc6946a1
   - f843b9afd94e
-  - 707023fa62fe
-  - c0b037b12765
-  - f51a6988658d
-  - 4009b2de324d
+  - 7a6655aa6eb2
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: anndata_import
   owner: iuc
   revisions:
   - 3701d29f7105
-  - 55e35e9203cf
-  - 13cf83ced60c
-  - 00712416fdaa
-  - 00fe5f33ba59
   - 93dd15e13e6a
+  - 55e35e9203cf
   - fb9e030ffae4
-  - d0a337ddf062
-  - a82bed364e1a
-  - 8f8c0fdd625d
-  - 6f143dfe902a
+  - 13cf83ced60c
   - cfc3f5a57dc6
+  - 00fe5f33ba59
+  - 8f8c0fdd625d
+  - d0a337ddf062
+  - 6f143dfe902a
+  - a82bed364e1a
+  - 00712416fdaa
   - 32e547223c9e
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -60,19 +60,19 @@ tools:
 - name: anndata_inspect
   owner: iuc
   revisions:
-  - 3a9aee9e3551
+  - a54b3bac44aa
+  - c44398de972f
   - 39e945f0b2c1
+  - afe044e6bc93
+  - 688357ad5e61
+  - 038e32885fec
+  - 8d71879034eb
+  - 14c576ea6148
+  - b9fac48532eb
   - 9301df6f892d
   - 6f0d0c784f09
-  - 038e32885fec
-  - a54b3bac44aa
-  - 688357ad5e61
-  - 8d71879034eb
-  - afe044e6bc93
+  - 3a9aee9e3551
   - ee98d611afc6
-  - b9fac48532eb
-  - c44398de972f
-  - 14c576ea6148
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: anndata_inspect
@@ -84,19 +84,19 @@ tools:
 - name: anndata_manipulate
   owner: iuc
   revisions:
-  - 417dc257dbbd
-  - e6a8d5fdca85
   - ed4996a16f7f
-  - 637e50759b72
-  - d9948b3dd270
-  - 9bd945a03d7b
-  - d4af736e7b83
   - 43cb7b5a6fe7
+  - e6a8d5fdca85
+  - d4af736e7b83
+  - be1fdce914c6
+  - d9948b3dd270
   - 3d748954434b
+  - 637e50759b72
+  - 417dc257dbbd
+  - 9bd945a03d7b
+  - b85871dd69f9
   - c4209ea387d4
   - 4f52a1835164
-  - be1fdce914c6
-  - b85871dd69f9
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: anndata_manipulate
@@ -108,19 +108,19 @@ tools:
 - name: anndata_ops
   owner: ebi-gxa
   revisions:
-  - 2e8022f1923c
-  - 890fb06a2893
   - fe75d2414dc0
   - 7ebc22f77d86
+  - 2e8022f1923c
   - a4774b7b2e85
+  - 890fb06a2893
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: baredsc_1d
   owner: iuc
   revisions:
-  - 02b1fe7aed76
-  - 0e70b2dfe4be
   - 769d815e4b0d
+  - 0e70b2dfe4be
+  - 02b1fe7aed76
   - 4fff5a293013
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -128,27 +128,27 @@ tools:
   owner: iuc
   revisions:
   - aa4a6f0916b4
+  - 344c2af50552
   - a90f8efe08b4
   - c29e7bb492bf
-  - 344c2af50552
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: baredsc_combine_1d
   owner: iuc
   revisions:
-  - 050cf43887d3
-  - c32347702e12
-  - b13d3e4c48e1
   - 5b7c81b35b89
+  - b13d3e4c48e1
+  - c32347702e12
+  - 050cf43887d3
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: baredsc_combine_2d
   owner: iuc
   revisions:
-  - ae969fdb8442
-  - 1d77986f9ddc
   - 02fc39c8610d
   - 239193b96d72
+  - ae969fdb8442
+  - 1d77986f9ddc
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cell_intensity_processing
@@ -184,12 +184,12 @@ tools:
 - name: dropletutils
   owner: iuc
   revisions:
-  - cdf4443d5625
-  - 2c1200fba922
   - 8855361fcfc5
-  - 10d928447114
-  - cfe1e6c28d95
+  - 2c1200fba922
   - 2ee6ff4d70fc
+  - cdf4443d5625
+  - cfe1e6c28d95
+  - 10d928447114
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: dropletutils
@@ -225,61 +225,61 @@ tools:
 - name: hicexplorer_chicaggregatestatistic
   owner: bgruening
   revisions:
-  - 65fc9fc648f4
-  - 01c37e54e86e
   - fb7068d30ec9
-  - e0bf4c323e9d
   - 952abbc4b1de
+  - 65fc9fc648f4
+  - e0bf4c323e9d
+  - 01c37e54e86e
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_chicdifferentialtest
   owner: bgruening
   revisions:
-  - 047e75f47337
   - 9d42a6133690
-  - f1c35f3f310d
   - 57aeaf6b237d
   - 7157e98ec11a
+  - f1c35f3f310d
+  - 047e75f47337
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_chicexportdata
   owner: bgruening
   revisions:
-  - cab616fe7e64
-  - 23b8d6b8960c
-  - 163fd744e235
-  - 0671a38a29d5
   - 8287cffbc375
+  - 23b8d6b8960c
+  - 0671a38a29d5
+  - cab616fe7e64
+  - 163fd744e235
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_chicplotviewpoint
   owner: bgruening
   revisions:
   - 013e53ccc7ac
-  - f47ac4a0b337
   - 84ebde3dbe86
-  - b9ab56aecd18
+  - f47ac4a0b337
   - 009ea872cdf5
+  - b9ab56aecd18
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_chicqualitycontrol
   owner: bgruening
   revisions:
+  - 853c072bbb11
   - 9ea228a9afc8
   - b892fa1fcaec
   - d2d5a1a5ce83
-  - 853c072bbb11
   - a63e9713c39d
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_chicsignificantinteractions
   owner: bgruening
   revisions:
-  - d637779642e3
   - e9cf8387e386
-  - 640e0e45518a
   - 45a386d18509
+  - d637779642e3
   - f8320df1866b
+  - 640e0e45518a
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_chicviewpointbackgroundmodel
@@ -287,218 +287,218 @@ tools:
   revisions:
   - 9d02f1819e81
   - c354255ff705
+  - f963c251ac77
   - fdb67db6d500
   - 462f7a0c85f6
-  - f963c251ac77
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_chicviewpoint
   owner: bgruening
   revisions:
   - f881c94fb3b3
-  - 40fee49bc6c3
-  - 888a4e836566
-  - c4ed35f4f77f
   - 90d52ca89318
+  - 40fee49bc6c3
+  - c4ed35f4f77f
+  - 888a4e836566
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hicadjustmatrix
   owner: bgruening
   revisions:
-  - 1151da933afd
-  - e06265d204f6
   - 782bdcb775fb
+  - e06265d204f6
   - 2dccb6bb0add
+  - 1151da933afd
   - 733162fae8b0
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hicaggregatecontacts
   owner: bgruening
   revisions:
+  - b05f662f9f35
+  - f0216498a666
   - 63c8377c58b3
   - 892443009ffc
   - 9c004f11ebe4
-  - f0216498a666
-  - b05f662f9f35
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hicaverageregions
   owner: bgruening
   revisions:
+  - fe3aa71590d5
   - 0ec8d77d1833
   - 1a21b8444747
-  - c72fa6cb8817
   - 8a11d70b6cd8
-  - fe3aa71590d5
+  - c72fa6cb8817
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hiccomparematrices
   owner: bgruening
   revisions:
-  - 6f078762ff7f
-  - e03780179ee5
-  - dea3f41d2656
   - 4f9305d3bb34
+  - dea3f41d2656
+  - e03780179ee5
+  - 6f078762ff7f
   - 3ee5332bf57c
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hiccompartmentspolarization
   owner: bgruening
   revisions:
-  - 4630448a0d88
+  - bdf5f2a9128c
   - 3a6a5381db36
   - 4401ed529d2c
-  - bdf5f2a9128c
   - a315574104c6
+  - 4630448a0d88
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hicconvertformat
   owner: bgruening
   revisions:
   - 2ba6cee8e4db
-  - a83732c79949
   - c0737631eea1
   - 5bc3e1ae21be
+  - a83732c79949
   - 0d0c6092cc43
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hiccorrectmatrix
   owner: bgruening
   revisions:
-  - 62b720dceb56
-  - ea19190ce5e0
-  - 30d7390bc918
   - 5710678db4bf
+  - 62b720dceb56
+  - 30d7390bc918
+  - ea19190ce5e0
   - c5ce0cbf73dc
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hiccorrelate
   owner: bgruening
   revisions:
-  - 5faa9d3839d0
   - cd40ca76865a
+  - 5faa9d3839d0
   - 2b4d6a8dab36
-  - 2786a931cad2
   - 61ddd95c5671
+  - 2786a931cad2
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hicdetectloops
   owner: bgruening
   revisions:
-  - 6a3f6054eb24
   - 0410b6aada45
-  - 18bf75bf5d67
   - bf9379529c3e
+  - 6a3f6054eb24
+  - 18bf75bf5d67
   - ffc33339cd3e
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hicdifferentialtad
   owner: bgruening
   revisions:
-  - 07dd436ea686
   - 5b245b3ded3f
+  - 07dd436ea686
+  - 77d8e0fd162a
   - 5dfba24d7bdd
   - 304782b9a927
-  - 77d8e0fd162a
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hicfindrestrictionsites
   owner: bgruening
   revisions:
+  - 0bac967bb5d7
+  - 972dcccb5bbc
+  - f1b3902f8baf
   - 6c5097f6d41e
   - 430acc59e883
-  - 972dcccb5bbc
-  - 0bac967bb5d7
-  - f1b3902f8baf
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hichyperoptdetectloops
   owner: bgruening
   revisions:
-  - bb8849fca57c
   - 1fa29fabe773
   - 409396ea5cf0
-  - 7f7c6ead2d0d
   - 9a02ac4d4f6e
+  - bb8849fca57c
+  - 7f7c6ead2d0d
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hicinfo
   owner: bgruening
   revisions:
-  - b0f33533181d
   - 51e40e9b6c3c
-  - 1a4407c082b5
+  - b0f33533181d
   - e4f8fceab96a
   - 58293f858e2d
+  - 1a4407c082b5
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hicinterintratad
   owner: bgruening
   revisions:
-  - 55b013e59018
-  - c261b6b05ee3
-  - eddb1f249f6c
-  - 3f55296daae6
   - 32173084d53f
+  - 3f55296daae6
+  - eddb1f249f6c
+  - c261b6b05ee3
+  - 55b013e59018
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hicmergedomains
   owner: bgruening
   revisions:
+  - b376ef118807
+  - ee33791e32dc
   - 4b194e675916
   - b6b8c8672756
-  - b376ef118807
   - d4a950e80002
-  - ee33791e32dc
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hicmergeloops
   owner: bgruening
   revisions:
-  - 2e49393b7d35
-  - ed900cd4a0a9
   - 910c6a1c3a27
-  - 7f88b2b4662d
+  - ed900cd4a0a9
   - 1511a8ebe906
+  - 7f88b2b4662d
+  - 2e49393b7d35
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hicnormalize
   owner: bgruening
   revisions:
+  - 200bd8e07e72
+  - f34ab9882252
+  - b1815cb2b298
   - 2aa5b6b65197
   - 6d042c96aceb
-  - f34ab9882252
-  - 200bd8e07e72
-  - b1815cb2b298
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hicplotaverageregions
   owner: bgruening
   revisions:
+  - 9b383d429659
+  - ea5d67ec94ab
   - 333c4b2f2581
   - 16a8d1688c65
   - dd9988943f53
-  - ea5d67ec94ab
-  - 9b383d429659
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hicplotdistvscounts
   owner: bgruening
   revisions:
-  - 06ced663d24f
-  - 11f39d7f6c64
-  - 6326cd29c1c3
   - 542194debf19
+  - 06ced663d24f
+  - 6326cd29c1c3
   - 9f0578013f9b
+  - 11f39d7f6c64
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hicplotsvl
   owner: bgruening
   revisions:
-  - beb5b5917d2f
-  - ff9f5d335041
   - 337705015ee8
   - d6af18556a1b
+  - ff9f5d335041
+  - beb5b5917d2f
   - b4e780e93c91
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -507,28 +507,28 @@ tools:
   revisions:
   - bb9e080ae77b
   - 58de3c7c8e89
-  - e285920f8585
-  - fc95dd19713a
   - 8d203e74869b
+  - fc95dd19713a
+  - e285920f8585
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hicquickqc
   owner: bgruening
   revisions:
-  - 21d859ad4502
-  - 5cbd7a902a8d
-  - ea8fb5e899e8
   - 23a221670b8d
+  - 5cbd7a902a8d
+  - 21d859ad4502
   - b13e7a200525
+  - ea8fb5e899e8
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hicsummatrices
   owner: bgruening
   revisions:
-  - d50ba4188943
-  - 36dfa2825a59
-  - 86958f9bec1b
   - f81750434d70
+  - 36dfa2825a59
+  - d50ba4188943
+  - 86958f9bec1b
   - 1d6af10874d5
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -547,38 +547,38 @@ tools:
 - name: hicexplorer_hictransform
   owner: bgruening
   revisions:
-  - 1de2276f633f
-  - a4b4bb07ed14
   - 27fe5cd1729c
+  - a4b4bb07ed14
   - f36828ebdc54
+  - 1de2276f633f
   - c7ee75442b80
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hicexplorer_hicvalidatelocations
   owner: bgruening
   revisions:
-  - ad32b4b3d438
-  - cef9fb4ece1c
   - 1d201e8378b3
-  - 11a3385e03b5
+  - ad32b4b3d438
   - 4060d361cf3c
+  - cef9fb4ece1c
+  - 11a3385e03b5
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: modify_loom
   owner: iuc
   revisions:
-  - db575b4c8b22
-  - 59be31ac9dc3
-  - 27f120c69246
-  - 70228646a181
   - 7784821452ac
-  - eeab712b0b99
-  - 4c9fa3c63d9e
-  - c822c5c1feef
-  - 4b0adaa31c95
-  - 03a479581820
-  - e98619de2776
+  - 70228646a181
   - 20a1efe32afb
+  - 03a479581820
+  - 4b0adaa31c95
+  - 59be31ac9dc3
+  - c822c5c1feef
+  - 4c9fa3c63d9e
+  - 27f120c69246
+  - eeab712b0b99
+  - e98619de2776
+  - db575b4c8b22
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: music_compare
@@ -624,15 +624,15 @@ tools:
 - name: raceid_clustering
   owner: iuc
   revisions:
-  - d2755d6016ca
-  - a4b734cd253b
-  - 14ac9a11465e
-  - f911a64454fb
+  - 49776718ae90
   - 7e014059a88d
   - c4f39bf4a068
+  - 14ac9a11465e
+  - d2755d6016ca
+  - a4b734cd253b
+  - f911a64454fb
   - 1c727d097441
   - 713f9dd0f77e
-  - 49776718ae90
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: raceid_clustering
@@ -644,14 +644,14 @@ tools:
 - name: raceid_filtnormconf
   owner: iuc
   revisions:
-  - b9712ed9c027
-  - 43c146e25a43
   - d45f092caf24
-  - 81aacdf3a656
-  - 7608d5faee41
-  - bb9a4270e288
-  - 4d69676e6af2
+  - b9712ed9c027
   - 8b917923f7d4
+  - bb9a4270e288
+  - 81aacdf3a656
+  - 43c146e25a43
+  - 7608d5faee41
+  - 4d69676e6af2
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: raceid_filtnormconf
@@ -663,13 +663,13 @@ tools:
 - name: raceid_inspectclusters
   owner: iuc
   revisions:
-  - 2b0d3e2f402a
   - 22c726451b40
-  - c7ddb719554d
-  - 37a47c4fd84d
-  - debffa24f4b1
+  - 2b0d3e2f402a
   - 25a519a368a4
   - 53d889b0a2c9
+  - 37a47c4fd84d
+  - debffa24f4b1
+  - c7ddb719554d
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: raceid_inspectclusters
@@ -681,13 +681,13 @@ tools:
 - name: raceid_inspecttrajectory
   owner: iuc
   revisions:
-  - 9606d2385547
-  - e5cd122b7555
-  - 6e90c8adf84f
-  - 42a08854eb66
   - fb7906aa5791
+  - 9606d2385547
   - 69018f285aa3
   - df8e4e54d367
+  - e5cd122b7555
+  - 42a08854eb66
+  - 6e90c8adf84f
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: raceid_inspecttrajectory
@@ -699,15 +699,15 @@ tools:
 - name: raceid_trajectory
   owner: iuc
   revisions:
-  - 72979cac22b2
-  - fe9bf1aa669e
-  - c92d0f9338c5
-  - e93b008c637a
-  - 44b935f2271b
   - 2bfd55b87af3
   - 2581f709c447
-  - 8efd06e9899d
   - 51e0736263e4
+  - 8efd06e9899d
+  - 44b935f2271b
+  - e93b008c637a
+  - fe9bf1aa669e
+  - 72979cac22b2
+  - c92d0f9338c5
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: raceid_trajectory
@@ -731,20 +731,20 @@ tools:
 - name: scanpy_cluster_reduce_dimension
   owner: iuc
   revisions:
-  - 38db3fef7aad
+  - aaa5da8e73a9
   - 6acb08931836
   - 49ce1315722c
-  - cb43c5d3acd3
-  - b2df381a6004
-  - f9353ee6a0d4
   - 4d8f983cd751
-  - aaa5da8e73a9
-  - 795751257d82
   - a84a73471be7
   - 6f83f8fd381f
-  - 77b91b9bdf52
+  - 38db3fef7aad
   - edec35114f72
+  - b2df381a6004
+  - 77b91b9bdf52
   - 635795e8e2d4
+  - cb43c5d3acd3
+  - f9353ee6a0d4
+  - 795751257d82
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: scanpy_cluster_reduce_dimension
@@ -756,19 +756,19 @@ tools:
 - name: scanpy_filter
   owner: iuc
   revisions:
-  - d636ce5cde16
-  - 28fca3c7f00d
-  - b409c2486353
   - 92a189c299d4
-  - a03ff8633507
+  - 28fca3c7f00d
+  - a97abb8cd15b
+  - fc0321c000a3
+  - d636ce5cde16
   - 277313130da5
   - 3c86f71498bc
-  - 64388be6d510
-  - 2e6029e47eb5
+  - b409c2486353
   - 8cb783c81905
+  - 2e6029e47eb5
   - 72a6bebab2a5
-  - fc0321c000a3
-  - a97abb8cd15b
+  - a03ff8633507
+  - 64388be6d510
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: scanpy_filter
@@ -780,21 +780,21 @@ tools:
 - name: scanpy_inspect
   owner: iuc
   revisions:
-  - 18262103fa61
-  - 27c054e8d949
-  - c5d3684f7c4c
-  - 5e9171dc8244
-  - 3b5ef3b00cdd
-  - 6c145a6868cc
   - f54f0f0598ad
-  - c0a80a16560f
+  - 6c145a6868cc
   - 3081ff5c84a3
   - 6bd82ed14acd
-  - d86cb2ce311b
-  - 5c3ebe2adc77
   - f096e702f7d4
-  - a8d291df615d
+  - c5d3684f7c4c
+  - 5c3ebe2adc77
+  - 18262103fa61
+  - c0a80a16560f
   - cc0deb593fc8
+  - a8d291df615d
+  - d86cb2ce311b
+  - 27c054e8d949
+  - 5e9171dc8244
+  - 3b5ef3b00cdd
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: scanpy_inspect
@@ -806,19 +806,19 @@ tools:
 - name: scanpy_normalize
   owner: iuc
   revisions:
-  - ab55fe8030b6
-  - 4766556db52c
-  - 94c19fb1281c
-  - 7b9fafe32c86
-  - 9f354c7c8c92
-  - cce57eeeaa54
-  - d844935c906c
-  - 3bcd5445cd7a
-  - 2b6498d4c8c6
   - 146ae5d70b47
   - 56c0d4acef02
+  - 4766556db52c
+  - d844935c906c
+  - 3bcd5445cd7a
   - c9cb76cf8d6c
+  - 94c19fb1281c
+  - 9f354c7c8c92
+  - 2b6498d4c8c6
   - a407e7f8bdc1
+  - 7b9fafe32c86
+  - ab55fe8030b6
+  - cce57eeeaa54
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: scanpy_normalize
@@ -830,20 +830,20 @@ tools:
 - name: scanpy_plot
   owner: iuc
   revisions:
-  - 0185bd174ea0
   - f7446fd8d5e7
-  - 5a5468c0d26f
   - 7647e5cd1b8b
-  - 7f478b3258ec
-  - dbbe1ea8ecb1
-  - aa0c474463c2
-  - 6adf98e782f3
-  - 40812a65a78b
   - 1072ce66b426
+  - 0185bd174ea0
+  - 40812a65a78b
+  - 6adf98e782f3
   - 95777145cb92
-  - 3560333de511
   - 16a1c3122996
+  - dbbe1ea8ecb1
   - 9b0cdb8cf6be
+  - 3560333de511
+  - 7f478b3258ec
+  - 5a5468c0d26f
+  - aa0c474463c2
   - 6f5349dd5c49
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -856,20 +856,20 @@ tools:
 - name: scanpy_remove_confounders
   owner: iuc
   revisions:
-  - c65fce500915
-  - 80fe16f87825
-  - 9fb627495ec2
-  - bf2017df9837
-  - 458e8f43a775
-  - f2f6c703da06
-  - d18e7a6e5cd4
-  - a39040ae0a38
-  - fe8f16c594ec
   - 1d5d61a8f47b
+  - fe8f16c594ec
+  - 9fb627495ec2
+  - 458e8f43a775
   - 73ab2ac53d06
   - be0d45c46e97
-  - 458d4ab0f894
+  - 80fe16f87825
   - 215733a383f2
+  - f2f6c703da06
+  - d18e7a6e5cd4
+  - bf2017df9837
+  - 458d4ab0f894
+  - a39040ae0a38
+  - c65fce500915
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: scanpy_remove_confounders
@@ -896,8 +896,8 @@ tools:
   owner: iuc
   revisions:
   - 7a365ec81b52
-  - ede400b28a58
   - b7ea9f09c02f
+  - ede400b28a58
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: scater_filter
@@ -916,8 +916,8 @@ tools:
   owner: iuc
   revisions:
   - 63dc52ce8c73
-  - 81e5bdff4853
   - 2e41b35b5bdd
+  - 81e5bdff4853
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: scater_plot_dist_scatter
@@ -936,8 +936,8 @@ tools:
   owner: iuc
   revisions:
   - 7022861faab0
-  - 46fc6751d746
   - 9e5c0bb18d08
+  - 46fc6751d746
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: scater_plot_pca
@@ -967,8 +967,8 @@ tools:
 - name: sceasy_convert
   owner: iuc
   revisions:
-  - 5c9b16bdbd5e
   - 9e80ebd12099
+  - 5c9b16bdbd5e
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: schicexplorer_schicadjustmatrix
@@ -1070,12 +1070,12 @@ tools:
 - name: seurat_clustering
   owner: iuc
   revisions:
-  - 6f9b445c3e13
-  - 8156af6b430c
   - 0db84eba4b55
-  - 110994732ae2
-  - 51eb02d9b17a
+  - 6f9b445c3e13
   - b70382a113e1
+  - 110994732ae2
+  - 8156af6b430c
+  - 51eb02d9b17a
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: seurat_create_seurat_object
@@ -1087,23 +1087,23 @@ tools:
 - name: seurat_create
   owner: iuc
   revisions:
+  - ad302917ecb9
+  - af8bdeb89691
   - ac5f8c583cba
-  - d24aa399eca0
   - 3672004ffdfb
   - a7af4acac32c
-  - ad302917ecb9
   - b9e7b804ec67
-  - af8bdeb89691
+  - d24aa399eca0
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: seurat_data
   owner: iuc
   revisions:
-  - 4ec52a83ec82
-  - 4a9e77e48da6
   - dde965aee073
-  - bae409fc946d
+  - 4ec52a83ec82
   - 228ac6864e64
+  - bae409fc946d
+  - 4a9e77e48da6
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: seurat_dim_plot
@@ -1151,10 +1151,10 @@ tools:
 - name: seurat_integrate
   owner: iuc
   revisions:
+  - ceda1673f63d
+  - ade6d8b67576
   - 7704fb998596
   - 74fa68f4e579
-  - ade6d8b67576
-  - ceda1673f63d
   - 2e2401b443cf
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -1173,11 +1173,11 @@ tools:
 - name: seurat_plot
   owner: iuc
   revisions:
-  - fee4b4eb0ef5
   - 98bb79188c3f
-  - 83f3879b10e8
   - b2818b72ebf9
   - c520f64ffd57
+  - 83f3879b10e8
+  - fee4b4eb0ef5
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: seurat_preprocessing
@@ -1185,8 +1185,8 @@ tools:
   revisions:
   - 5d5fe5659252
   - 923f6a60c92e
-  - 7505f6dae719
   - 6bccf5f85f92
+  - 7505f6dae719
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: seurat_read10x
@@ -1198,11 +1198,11 @@ tools:
 - name: seurat_reduce_dimension
   owner: iuc
   revisions:
-  - a9085181e2a8
-  - 8bde466e6171
-  - 46ed93e8da30
   - 58fc93d11a9f
   - 426a94b51916
+  - 46ed93e8da30
+  - a9085181e2a8
+  - 8bde466e6171
   - c15978515ff0
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -1233,8 +1233,8 @@ tools:
 - name: sinto_barcode
   owner: iuc
   revisions:
-  - e188e2c2598b
   - d1b34ac42b8f
+  - e188e2c2598b
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: sinto_fragments
@@ -1253,33 +1253,33 @@ tools:
 - name: snapatac2_clustering
   owner: iuc
   revisions:
-  - d3ea0ba3d066
-  - 8f8bef61fd0b
   - d258720d9a42
+  - 8f8bef61fd0b
+  - d3ea0ba3d066
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: snapatac2_peaks_and_motif
   owner: iuc
   revisions:
-  - 588c811fdd48
   - 02a7162fc510
+  - 588c811fdd48
   - 64fa083411f1
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: snapatac2_plotting
   owner: iuc
   revisions:
-  - 05bd4db20227
   - fecf9664c885
   - 1ac4a5f05f33
+  - 05bd4db20227
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: snapatac2_preprocessing
   owner: iuc
   revisions:
-  - 20c4011e1458
-  - c5c94e01a1b5
   - cec3e76eaf05
+  - c5c94e01a1b5
+  - 20c4011e1458
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: squidpy
@@ -1291,9 +1291,9 @@ tools:
 - name: velocyto_cli
   owner: iuc
   revisions:
-  - 883c33ef3372
-  - f66590d0d3af
   - 90e95e9ee190
+  - f66590d0d3af
+  - 883c33ef3372
   tool_panel_section_label: Single-cell
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: vitessce_spatial
