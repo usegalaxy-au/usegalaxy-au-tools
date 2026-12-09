@@ -2,31 +2,31 @@ tools:
 - name: abricate
   owner: iuc
   revisions:
-  - c2ef298da409
   - 6e9aea89e388
   - 78c75f134c16
-  - d8b0de0554a9
-  - 4efdca267d51
   - 3f3e247c053d
   - 31f58ec0459a
+  - 4efdca267d51
+  - c2ef298da409
+  - d8b0de0554a9
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: abritamr
   owner: iuc
   revisions:
-  - e17bbe564242
+  - ce54031c2235
+  - 468fd92deaaa
   - 3e8233ce0b99
   - ca5d51152817
-  - 468fd92deaaa
-  - ce54031c2235
+  - e17bbe564242
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: aegean_canongff3
   owner: iuc
   revisions:
+  - a95f8ab1e24f
   - c45c9dd066e2
   - 3f438bf5475d
-  - a95f8ab1e24f
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: aegean_gaeval
@@ -46,24 +46,24 @@ tools:
 - name: aegean_parseval
   owner: iuc
   revisions:
+  - d6c074a93c51
   - c8faf125cfa3
   - 1b52f0c8ad7f
-  - d6c074a93c51
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: annotatemyids
   owner: iuc
   revisions:
-  - 44018dd6b447
-  - f29602ae449e
   - cd2480f35935
   - 1aae04680c4b
-  - 4f2967b27e67
-  - 133f36c29579
+  - f29602ae449e
   - fe3ca740a485
   - a79ee60b6926
-  - b5d8e5475247
   - 3e1f6f6d557e
+  - 44018dd6b447
+  - b5d8e5475247
+  - 133f36c29579
+  - 4f2967b27e67
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: antismash
@@ -77,57 +77,57 @@ tools:
   owner: bgruening
   revisions:
   - 2fdc599f2814
+  - aada0deea587
   - dc027fa56d55
+  - 6519ebe25019
   - f1e653756174
   - 7be22100e5e1
-  - 6519ebe25019
-  - aada0deea587
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: augustus
   owner: bgruening
   revisions:
-  - 09855551d713
-  - 0fc0f9cf035a
-  - 534814b64234
-  - ca6d970d931c
   - bd0e53f3a891
+  - 09855551d713
+  - 534814b64234
+  - 0fc0f9cf035a
+  - ca6d970d931c
   - 28433faa6e42
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: bakta
   owner: iuc
   revisions:
-  - c03be23045b7
-  - 728dacaf08a9
-  - 1942e86e2ee1
-  - d77802fe76f7
-  - 92eee5f31117
-  - da5f1924bb2e
   - 292eea8defa7
+  - 728dacaf08a9
+  - d77802fe76f7
+  - c03be23045b7
+  - da5f1924bb2e
+  - 92eee5f31117
+  - 1942e86e2ee1
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: barrnap
   owner: iuc
   revisions:
   - 7355bbf5e05f
-  - fe48aa4ccd5e
   - 8fd427007e93
+  - fe48aa4ccd5e
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: biotradis
   owner: iuc
   revisions:
-  - 41c3be3a7e3e
   - be540ea30602
+  - 41c3be3a7e3e
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: braker3
   owner: genouest
   revisions:
-  - a9b0b926e133
   - 0be6820e3268
   - 5460380cc057
+  - a9b0b926e133
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: chipseeker
@@ -140,13 +140,13 @@ tools:
 - name: compleasm
   owner: iuc
   revisions:
-  - 0b833dc20f00
+  - 2b9b64614d0c
+  - fc7334661489
+  - 8f20a5b9b282
   - 7109a27a11db
   - c8913c72ee87
-  - fc7334661489
-  - 2b9b64614d0c
-  - 8f20a5b9b282
   - f421fd0c42ea
+  - 0b833dc20f00
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: coreprofiler_allele_calling
@@ -159,10 +159,10 @@ tools:
 - name: cpat
   owner: bgruening
   revisions:
-  - 1ac12c0cc7a0
-  - 7ccc6234b54e
   - 8e9e228c54c4
+  - 7ccc6234b54e
   - 4594ca417b13
+  - 1ac12c0cc7a0
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: ectyper
@@ -180,9 +180,9 @@ tools:
 - name: eggnog_mapper
   owner: galaxyp
   revisions:
-  - 9d1fbff733cf
   - 02439eb2b37d
   - 63662ae295d6
+  - 9d1fbff733cf
   - d9c3016f7283
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -213,8 +213,8 @@ tools:
 - name: fgenesh_annotate
   owner: galaxy-australia
   revisions:
-  - c95fc9cd26a1
   - 529f6bb5841d
+  - c95fc9cd26a1
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fgenesh_check
@@ -280,63 +280,63 @@ tools:
 - name: funannotate_annotate
   owner: iuc
   revisions:
-  - 582fd74dc2a1
   - 9f2455341fac
-  - b6b5cd37f2a2
-  - 756376aeb1ae
-  - 14f588312c56
   - 0b8d49d3742d
   - 3bbe70fef6df
+  - 582fd74dc2a1
+  - 756376aeb1ae
+  - 14f588312c56
+  - b6b5cd37f2a2
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: funannotate_clean
   owner: iuc
   revisions:
-  - a230ea445788
-  - 30fb23d4c31c
-  - 1691af4a0d17
-  - 19ddd5557b4f
-  - 73428a792541
   - 0ffe5be70caf
   - 8e1ace8f77c6
+  - 1691af4a0d17
+  - 30fb23d4c31c
+  - 19ddd5557b4f
+  - a230ea445788
   - 989f7c061f35
+  - 73428a792541
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: funannotate_compare
   owner: iuc
   revisions:
-  - 494f0bb4a993
-  - 7f8f38e27dee
-  - 5a5ae61da69c
-  - 30f08d74024f
-  - e94187d661df
   - 563a19373357
+  - e94187d661df
+  - 494f0bb4a993
   - 57c6718cbfcc
+  - 5a5ae61da69c
+  - 7f8f38e27dee
+  - 30f08d74024f
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: funannotate_predict
   owner: iuc
   revisions:
-  - 3cc3ef448854
-  - 7abc5f6dd595
   - f31125bb85ea
-  - 2bba2ff070d9
-  - 1bc5a03faf2e
-  - d6c7106b7b2e
   - f77d7b685bb3
+  - 2bba2ff070d9
+  - 3cc3ef448854
+  - d6c7106b7b2e
+  - 1bc5a03faf2e
+  - 7abc5f6dd595
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: funannotate_sort
   owner: iuc
   revisions:
-  - 0346aad0d6dd
   - fed64e676186
+  - 520e30695ec3
   - d3af38b9c7e1
   - d77fdcca400e
-  - b3cf4684e9c7
-  - 520e30695ec3
   - 54961e026fe4
+  - b3cf4684e9c7
   - 52af33194019
+  - 0346aad0d6dd
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: get_orfs_or_cdss
@@ -348,11 +348,11 @@ tools:
 - name: gff_to_prot
   owner: iuc
   revisions:
-  - 2aea122fbd25
-  - 661f6905c142
-  - 07d7991bf205
-  - 661c164268cc
   - 79261884facd
+  - 661f6905c142
+  - 661c164268cc
+  - 2aea122fbd25
+  - 07d7991bf205
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: goenrichment
@@ -364,10 +364,10 @@ tools:
 - name: goseq
   owner: iuc
   revisions:
-  - 43798b4caee0
-  - 8f51a7500540
-  - ef2ad746b589
   - 8b3e3657034e
+  - 43798b4caee0
+  - ef2ad746b589
+  - 8f51a7500540
   - 602de62d995b
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -380,9 +380,9 @@ tools:
 - name: helixer
   owner: genouest
   revisions:
+  - ec1a90b97047
   - 7bc75dd0f782
   - c2fc4ac35199
-  - ec1a90b97047
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hmmer3
@@ -394,16 +394,16 @@ tools:
 - name: infernal
   owner: bgruening
   revisions:
+  - c9e29ac5d099
   - 3711f654044e
   - 477d829d3250
-  - c9e29ac5d099
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: interproscan
   owner: bgruening
   revisions:
-  - 98cafcbd2578
   - 74810db257cc
+  - 98cafcbd2578
   - c55643c3d813
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -416,8 +416,8 @@ tools:
 - name: length_and_gc_content
   owner: iuc
   revisions:
-  - 0e7eadbd461c
   - e3ba567abdf5
+  - 0e7eadbd461c
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: liftoff
@@ -436,9 +436,9 @@ tools:
 - name: maker
   owner: iuc
   revisions:
-  - 3c1a01127868
-  - 370c210d9541
   - d46d803ca6cc
+  - 370c210d9541
+  - 3c1a01127868
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: miniprot_index
@@ -456,19 +456,19 @@ tools:
 - name: mitos2
   owner: iuc
   revisions:
-  - 59c8717f6925
-  - b815ec682418
-  - c8ac28e8ac44
   - 624606f7c996
-  - 033755194fe9
+  - 59c8717f6925
+  - c8ac28e8ac44
   - e95d52d295d7
+  - 033755194fe9
+  - b815ec682418
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: mob_suite
   owner: nml
   revisions:
-  - 93ba63eaf394
   - '179497074102'
+  - 93ba63eaf394
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: multigsea
@@ -530,13 +530,13 @@ tools:
 - name: prokka
   owner: crs4
   revisions:
+  - 8a22554cdde2
+  - eaee459f3d69
   - a17498c603ec
+  - 8096daf9ce73
+  - c105b66eaab1
   - d643e3b03500
   - bf68eb663bc3
-  - 8096daf9ce73
-  - eaee459f3d69
-  - c105b66eaab1
-  - 8a22554cdde2
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: red
@@ -548,9 +548,9 @@ tools:
 - name: repeat_masker
   owner: bgruening
   revisions:
+  - 3f987772e283
   - ba6d2c32f797
   - 31763a56f1d7
-  - 3f987772e283
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: repeatmodeler
@@ -581,22 +581,22 @@ tools:
 - name: snpeff
   owner: iuc
   revisions:
+  - 68693743661e
+  - 5c7b70713fb5
   - 6322be79bd8e
-  - 8f92c2b26e6d
+  - 5a29ab10dba6
   - 5b80f544c67f
   - 268d162b9c49
-  - c7275bd8b4d6
   - cfcf33df7fc0
-  - 68693743661e
-  - 5a29ab10dba6
-  - 5c7b70713fb5
+  - 8f92c2b26e6d
+  - c7275bd8b4d6
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: snpsift
   owner: iuc
   revisions:
-  - 09d6806c609e
   - 2d6319686ea3
+  - 09d6806c609e
   - 5fab4f81391d
   - 0abc5513f795
   - 2b3e65a4252f
@@ -611,10 +611,10 @@ tools:
 - name: sortmerna
   owner: rnateam
   revisions:
-  - eb35257d2e29
   - f7746d145125
   - aadbe1067c20
   - 10b84b577117
+  - eb35257d2e29
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: spaln
@@ -639,36 +639,36 @@ tools:
 - name: tbprofiler
   owner: iuc
   revisions:
-  - 51dd22484644
-  - d03af1c7002c
-  - ac8250086ac3
-  - 37213cf56392
-  - 809dfc93d593
-  - ba6f87115e13
-  - 60a1dad331ec
-  - 8cb134b8c1a5
   - 200c378d85f3
-  - 4839e590cb26
+  - d03af1c7002c
   - 45083d070fb8
+  - ba6f87115e13
   - e1a9d6fd258d
+  - 37213cf56392
+  - 8cb134b8c1a5
+  - 4839e590cb26
   - 037a11682176
+  - 51dd22484644
+  - ac8250086ac3
+  - 60a1dad331ec
+  - 809dfc93d593
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: tiberius
   owner: iuc
   revisions:
+  - 0f10ac29126a
   - 5b6770e86f0e
   - c0afea1f4684
-  - 0f10ac29126a
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: transit_gumbel
   owner: iuc
   revisions:
-  - 3b1e4eb22a7c
   - 8fc50fe60127
-  - f50807720df1
   - a6c8b6e47c51
+  - f50807720df1
+  - 3b1e4eb22a7c
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: transit_hmm
@@ -690,16 +690,16 @@ tools:
 - name: transit_tn5gaps
   owner: iuc
   revisions:
-  - d516fc63b6e5
   - 3f5fc4b09496
+  - d516fc63b6e5
   - 738875f13f9c
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: trna_prediction
   owner: bgruening
   revisions:
-  - 358f58401cd6
   - b86f3e5626f4
+  - 358f58401cd6
   tool_panel_section_label: Annotation
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: windowmasker

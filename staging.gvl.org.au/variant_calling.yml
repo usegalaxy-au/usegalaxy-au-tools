@@ -2,20 +2,20 @@ tools:
 - name: artic_guppyplex
   owner: iuc
   revisions:
+  - 311d11c4a68b
+  - 8761f1397463
+  - c23737f9714f
   - 00e20a06ff1e
   - e92767bd4412
-  - 8761f1397463
-  - 311d11c4a68b
-  - c23737f9714f
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: artic_minion
   owner: iuc
   revisions:
-  - 92dcc1060a3f
-  - 468b90c41cde
   - 7021ed347f7e
   - c218cc6bf765
+  - 92dcc1060a3f
+  - 468b90c41cde
   - 93cfe7df7f8a
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -112,8 +112,8 @@ tools:
 - name: breseq
   owner: iuc
   revisions:
-  - 85c57cc9b558
   - 0d18a3ba2d1c
+  - 85c57cc9b558
   - 82fb5e3bb93e
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -134,73 +134,73 @@ tools:
 - name: cnvkit_antitarget
   owner: iuc
   revisions:
-  - 3c5ff748fdbc
-  - 9b97524f8fd3
   - f1b016247826
+  - 9b97524f8fd3
+  - 3c5ff748fdbc
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cnvkit_autobin
   owner: iuc
   revisions:
-  - 1193393e7247
   - 1b46c875128f
   - 33ceac9ae827
+  - 1193393e7247
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cnvkit_batch
   owner: iuc
   revisions:
+  - e806f882a413
   - d9741a570506
   - 2af152c1d61b
-  - e806f882a413
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cnvkit_breaks
   owner: iuc
   revisions:
-  - 6cb948b3c396
-  - b77e9ce643a6
   - d889cf77ec0d
+  - b77e9ce643a6
+  - 6cb948b3c396
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cnvkit_call
   owner: iuc
   revisions:
-  - 5a217fbf2326
-  - 58328c8e37df
   - 79b2add55e02
+  - 58328c8e37df
+  - 5a217fbf2326
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cnvkit_coverage
   owner: iuc
   revisions:
+  - fa0f5bcbb41a
   - 5170090eaf4e
   - 9410f163f2e7
-  - fa0f5bcbb41a
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cnvkit_diagram
   owner: iuc
   revisions:
-  - 8f642a41cd94
   - 6f0b95433ccc
+  - 8f642a41cd94
   - 1924416359eb
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cnvkit_export_bed
   owner: iuc
   revisions:
+  - 944f92089b9a
   - '704196245568'
   - 425177dc5fbb
-  - 944f92089b9a
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cnvkit_export_cdt
   owner: iuc
   revisions:
-  - 21a1d65e26ba
-  - ec94f08ee5e3
   - 255f1b5ed3c9
+  - ec94f08ee5e3
+  - 21a1d65e26ba
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cnvkit_export_jtv
@@ -214,25 +214,25 @@ tools:
 - name: cnvkit_export_nexus_basic
   owner: iuc
   revisions:
+  - b1e27c68c067
   - 4432f522aa4d
   - 63439e1d6625
-  - b1e27c68c067
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cnvkit_export_nexus_ogt
   owner: iuc
   revisions:
-  - 3cc23363834b
   - 5b8288d21d5e
   - 3ff8c9859bde
+  - 3cc23363834b
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cnvkit_export_seg
   owner: iuc
   revisions:
+  - 4e4aac27becc
   - 40918fee953b
   - 420e321a624b
-  - 4e4aac27becc
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cnvkit_export_vcf
@@ -246,24 +246,24 @@ tools:
 - name: cnvkit_fix
   owner: iuc
   revisions:
+  - e166ab431152
   - 294990cb10cd
   - aa3fa1c29ccf
-  - e166ab431152
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cnvkit_genemetrics
   owner: iuc
   revisions:
+  - aafd56f1b0f7
   - e97c4012c409
   - bb5dc90e2ef1
-  - aafd56f1b0f7
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cnvkit_heatmap
   owner: iuc
   revisions:
-  - 11d0d7c2269f
   - 41a25bd96ec6
+  - 11d0d7c2269f
   - d928f3327639
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -271,56 +271,56 @@ tools:
   owner: iuc
   revisions:
   - 403825b9349a
-  - 73abbf6495be
   - 359b27c70d36
+  - 73abbf6495be
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cnvkit_scatter
   owner: iuc
   revisions:
-  - 64960243c9e1
   - 694411aa16e4
   - b058aa0659fc
+  - 64960243c9e1
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cnvkit_segment
   owner: iuc
   revisions:
-  - 55276b203212
   - bdd0e8e05933
   - bb1c663a9c46
+  - 55276b203212
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cnvkit_segmetrics
   owner: iuc
   revisions:
   - 1db1abe1d711
-  - 046b04fc7284
   - 0233886f275d
+  - 046b04fc7284
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cnvkit_sex
   owner: iuc
   revisions:
-  - 27b32e5dd963
-  - 3da78a2562fc
   - 9f300faccb88
+  - 3da78a2562fc
+  - 27b32e5dd963
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cnvkit_target
   owner: iuc
   revisions:
   - 8e75b2d61784
-  - 0db7f818e6b3
   - db3588a9051f
+  - 0db7f818e6b3
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cnvkit_theta
   owner: iuc
   revisions:
-  - 6ac070f93abb
   - f5f4af3df0e0
   - b9688f52a18f
+  - 6ac070f93abb
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: control_freec
@@ -334,55 +334,55 @@ tools:
   owner: iuc
   revisions:
   - 278efc44f61a
-  - cb441f258c37
-  - 23d7e75d850e
-  - ccc439243918
   - d8fb9fa763a0
+  - ccc439243918
+  - 23d7e75d850e
   - c0f8fe52948e
+  - cb441f258c37
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: freebayes
   owner: devteam
   revisions:
-  - a5937157062f
-  - ae2f044f7b1c
-  - 57def2d7c093
-  - ef2c525bd8cd
-  - 85dc96ebc770
-  - e698621cca1f
-  - 04fa42777df9
   - 1e1291983bc7
-  - 156b60c1530f
+  - e698621cca1f
   - 3e954e7125bf
+  - 156b60c1530f
+  - 57def2d7c093
+  - 85dc96ebc770
+  - a5937157062f
+  - 04fa42777df9
+  - ae2f044f7b1c
+  - ef2c525bd8cd
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: lofreq_alnqual
   owner: iuc
   revisions:
-  - 4e7fc9795034
   - e61c9ac190ad
   - 09d6e4693887
   - 435b157bed6d
+  - 4e7fc9795034
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: lofreq_call
   owner: iuc
   revisions:
-  - dfadc322b065
-  - 72d76a5adbc9
-  - 65432c3abf6c
-  - 03627f24605f
+  - 3b4b2121842f
   - e1461b5c52a0
   - 074d44697036
-  - 3b4b2121842f
   - 4805fe3d8fda
+  - 72d76a5adbc9
+  - dfadc322b065
+  - 65432c3abf6c
+  - 03627f24605f
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: lofreq_filter
   owner: iuc
   revisions:
-  - 3e0e44d971d5
   - 9cb929f21cfa
+  - 3e0e44d971d5
   - 701d134358ad
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -398,9 +398,9 @@ tools:
 - name: lofreq_viterbi
   owner: iuc
   revisions:
+  - dbd9f2db9ed8
   - facfecd498e4
   - cdaab621d454
-  - dbd9f2db9ed8
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: naive_variant_caller
@@ -412,28 +412,28 @@ tools:
 - name: plink
   owner: iuc
   revisions:
-  - 2c0ac05fe240
   - 9c48485bf664
+  - 2c0ac05fe240
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: sniffles
   owner: iuc
   revisions:
-  - c7a721c21e01
-  - 43fffeed243f
   - 93c4b04a0769
+  - 43fffeed243f
+  - c7a721c21e01
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: snippy
   owner: iuc
   revisions:
   - c3b0d50d1b53
-  - fa016f1eea1a
-  - 5bbf9eada9c2
   - c9a8ef2aa380
-  - 08d22d220254
-  - 048730aa6fd4
+  - 5bbf9eada9c2
   - 9bccc8404a3c
+  - 08d22d220254
+  - fa016f1eea1a
+  - 048730aa6fd4
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: snp_dists
@@ -476,11 +476,11 @@ tools:
 - name: tb_variant_filter
   owner: iuc
   revisions:
-  - 3b1e7c170b10
   - e7aff4a85df5
   - ee4a90760848
   - 32f14a2723ec
   - 40f0591deda0
+  - 3b1e7c170b10
   tool_panel_section_label: Variant Calling
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: tbvcfreport

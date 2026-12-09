@@ -2,8 +2,8 @@ tools:
 - name: fastq_quality_filter
   owner: devteam
   revisions:
-  - 7b4468117008
   - cb57980cefa0
+  - 7b4468117008
   - e41385662e5e
   - ce9cd02d5b88
   tool_panel_section_label: FASTQ Quality Control
@@ -18,14 +18,14 @@ tools:
 - name: fastqc
   owner: devteam
   revisions:
-  - e7b2202befea
-  - f2e8552cf1d0
-  - 9da02be9c6cc
-  - 2b0c9d9fc6ca
   - 3d0c7bdf12f5
-  - 2c64fded1286
+  - e7b2202befea
+  - 9da02be9c6cc
   - 5ec9f6bceaee
   - ff9530579d1f
+  - 2c64fded1286
+  - 2b0c9d9fc6ca
+  - f2e8552cf1d0
   tool_panel_section_label: FASTQ Quality Control
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastqe
@@ -38,66 +38,66 @@ tools:
 - name: fastx_nucleotides_distribution
   owner: devteam
   revisions:
-  - ad116ae3f4d9
-  - 18a51655db17
   - 81718e0eba05
+  - 18a51655db17
+  - ad116ae3f4d9
   tool_panel_section_label: FASTQ Quality Control
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: fastx_quality_statistics
   owner: devteam
   revisions:
-  - 59003d0543cd
   - 5d39ad51de11
   - 7306ec78632a
+  - 59003d0543cd
   tool_panel_section_label: FASTQ Quality Control
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: filtlong
   owner: iuc
   revisions:
-  - 0d9cd7b02f14
   - a72af9de6bf5
-  - 1dfbdcbf604b
-  - 1f296803dfa3
   - 8880fb74ef56
+  - 1f296803dfa3
+  - 1dfbdcbf604b
+  - 0d9cd7b02f14
   tool_panel_section_label: FASTQ Quality Control
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: multiqc
   owner: iuc
   revisions:
-  - 3d93dd18d9f8
-  - 0559e0711094
-  - b2f1f75d49c4
-  - abfd8a6544d7
-  - bf675f34b056
-  - f7985e0479b9
-  - 31c42a2c02d3
-  - 9a913cdee30e
   - a7e081ceb76a
-  - 5e33b465d8d5
-  - d2aaac19f42f
-  - 97255f6fdf7e
+  - 371299578b8e
   - 862943c10425
-  - 94b6bea727ae
-  - e4dd4c0622f6
-  - fac2260bc88a
-  - 26ee5e11ecbe
+  - bf675f34b056
+  - dc0f5512911c
   - ca7fced90f71
+  - fac2260bc88a
+  - 9a913cdee30e
+  - 94b6bea727ae
+  - 5e33b465d8d5
+  - abfd8a6544d7
+  - 31c42a2c02d3
+  - e4dd4c0622f6
+  - 1c2db0054039
+  - 0559e0711094
   - f7e2f1eb3a16
   - 75c93c70d094
-  - 1c2db0054039
-  - dc0f5512911c
-  - 371299578b8e
+  - 97255f6fdf7e
+  - b2f1f75d49c4
+  - f7985e0479b9
+  - 3d93dd18d9f8
+  - d2aaac19f42f
+  - 26ee5e11ecbe
   tool_panel_section_label: FASTQ Quality Control
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: trim_galore
   owner: bgruening
   revisions:
   - 084bbd8ba7b8
-  - cd7e644cae1d
-  - eefb644655a5
-  - 433db23e1c1d
   - b94789823aad
-  - 7462caed7065
+  - 433db23e1c1d
+  - cd7e644cae1d
   - 949f01671246
+  - 7462caed7065
+  - eefb644655a5
   tool_panel_section_label: FASTQ Quality Control
   tool_shed_url: toolshed.g2.bx.psu.edu
