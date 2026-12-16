@@ -32,20 +32,20 @@ tools:
 - name: datamash_ops
   owner: iuc
   revisions:
-  - 4c07ddedc198
   - 746e8e4bf929
   - 419027d822d6
-  - 2f3c6f2dcf39
-  - 562f3c677828
   - 01f9258ef238
+  - 2f3c6f2dcf39
   - aaafc0ac4dd2
+  - 4c07ddedc198
+  - 562f3c677828
   tool_panel_section_label: Statistics
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: dwt_cor_ava_perclass
   owner: devteam
   revisions:
-  - b87bbe6bc044
   - a0defff5cf89
+  - b87bbe6bc044
   tool_panel_section_label: Statistics
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: dwt_cor_avb_all
@@ -58,23 +58,23 @@ tools:
 - name: dwt_ivc_all
   owner: devteam
   revisions:
-  - 0b89b03ad760
   - 506ae7b0d85d
+  - 0b89b03ad760
   tool_panel_section_label: Statistics
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: dwt_var_perclass
   owner: devteam
   revisions:
-  - cb422b6f49d2
   - 781e68074f84
+  - cb422b6f49d2
   tool_panel_section_label: Statistics
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: dwt_var_perfeature
   owner: devteam
   revisions:
   - cb1c59d69557
-  - 7a15159140d1
   - 6c29c7e347e8
+  - 7a15159140d1
   tool_panel_section_label: Statistics
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: generate_pc_lda_matrix
@@ -86,8 +86,8 @@ tools:
 - name: iwtomics_loadandplot
   owner: iuc
   revisions:
-  - 34abac8eb3e7
   - ce633cc8f5f9
+  - 34abac8eb3e7
   tool_panel_section_label: Statistics
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: iwtomics_plotwithscale
@@ -107,6 +107,7 @@ tools:
 - name: mic_50_90_distribution
   owner: iuc
   revisions:
+  - aa561b4694be
   - 6bd88f32bec0
   tool_panel_section_label: Statistics
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -114,6 +115,7 @@ tools:
   owner: iuc
   revisions:
   - 9beee2242f59
+  - 047a21c1c364
   tool_panel_section_label: Statistics
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: mic_50_90_verify_report
@@ -143,62 +145,63 @@ tools:
 - name: sklearn_build_pipeline
   owner: bgruening
   revisions:
-  - 43a859a0fab5
-  - 1ed23c988ff6
-  - aef56d0e7a61
-  - bf5b6f5a18ed
-  - 840f29aad145
-  - 78eb20e5bdd3
   - 7442b94d6a1e
   - b1eda492f063
-  - 9c3e1d3235c8
   - bc0117538945
+  - 43a859a0fab5
+  - 840f29aad145
+  - bf5b6f5a18ed
+  - aef56d0e7a61
+  - cce2623e64ee
+  - 9c3e1d3235c8
+  - 1ed23c988ff6
+  - 78eb20e5bdd3
   tool_panel_section_label: Statistics
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: sklearn_estimator_attributes
   owner: bgruening
   revisions:
+  - ad90ba983391
+  - 375bbd555f4a
   - 0a43c856e1d8
   - fb9782000c55
-  - 3881482e568e
-  - ad90ba983391
+  - aa243478bb94
   - e19359b23e54
-  - 9fda0b82f419
-  - 375bbd555f4a
   - d0352e8b4c10
   - 07843f917990
-  - aa243478bb94
+  - 9fda0b82f419
+  - 3881482e568e
   tool_panel_section_label: Statistics
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: sklearn_nn_classifier
   owner: bgruening
   revisions:
-  - 0c612f257a48
-  - 2c58b83c9bad
   - b08be9b423a9
-  - 7ae443e6217d
-  - cd02bf168d23
-  - 4cc980df6265
-  - 531513ce17a5
-  - 900c42c3eef4
+  - 2c58b83c9bad
   - 672327583f74
+  - 900c42c3eef4
+  - cd02bf168d23
+  - 0c612f257a48
+  - 7ae443e6217d
+  - 531513ce17a5
   - 187226dceb22
+  - 4cc980df6265
   tool_panel_section_label: Statistics
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: sklearn_numeric_clustering
   owner: bgruening
   revisions:
-  - 7dd3fb35904f
-  - 86d4c2b66e16
-  - ad7e0b4291ee
-  - 1dd433d2c92c
-  - 4bbaf77573ef
-  - 1bdac8249aa1
-  - 3f47455838a9
-  - 2468c4e3baed
   - 981a0328d6bb
   - bb9fc9d46ea4
+  - 1bdac8249aa1
+  - 2468c4e3baed
+  - 1dd433d2c92c
   - 88bd281cdf65
+  - ad7e0b4291ee
+  - 4bbaf77573ef
+  - 86d4c2b66e16
+  - 6005522c68a0
+  - 7dd3fb35904f
   tool_panel_section_label: Statistics
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: t_test_two_samples
