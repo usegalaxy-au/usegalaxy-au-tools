@@ -8,8 +8,9 @@ tools:
 - name: binette
   owner: iuc
   revisions:
-  - 15dba9749732
   - 9053a39d7994
+  - 8550c4b62403
+  - 15dba9749732
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: biobox_add_taxid
@@ -21,8 +22,8 @@ tools:
 - name: bracken
   owner: iuc
   revisions:
-  - 4d350ac5148e
   - 0c7b6eb7e752
+  - 4d350ac5148e
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cami_amber_add
@@ -46,9 +47,9 @@ tools:
 - name: cat_bins
   owner: iuc
   revisions:
-  - 0c1d6b4abca0
   - 0094893f5001
   - 18676df0cb3a
+  - 0c1d6b4abca0
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: cat_prepare
@@ -67,60 +68,60 @@ tools:
 - name: checkm2
   owner: iuc
   revisions:
-  - fd8ed3767ebb
   - 24313e0ff049
-  - dd6cab3012e1
+  - fd8ed3767ebb
   - 66acaec9f386
+  - dd6cab3012e1
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: checkm_analyze
   owner: iuc
   revisions:
-  - bcb8dc01f296
   - 0c8a4a32f282
-  - f23a0598b4bc
-  - bb45f97b9579
   - 027297969224
+  - bb45f97b9579
+  - f23a0598b4bc
+  - bcb8dc01f296
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: checkm_lineage_set
   owner: iuc
   revisions:
-  - 3f32eb89d482
-  - 2aa4779e108b
-  - e4fdb6e48445
   - a32ee0bb028b
+  - 3f32eb89d482
   - 3693acdbf0d6
+  - e4fdb6e48445
+  - 2aa4779e108b
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: checkm_lineage_wf
   owner: iuc
   revisions:
-  - '482705438671'
-  - c3735bcc9cb8
-  - 504a555b2bfb
   - dcbbec865b86
+  - 504a555b2bfb
+  - '482705438671'
   - 8345d273ba82
+  - c3735bcc9cb8
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: checkm_plot
   owner: iuc
   revisions:
-  - bfbfffa0fd9d
   - b008cdeca513
   - 0ac2ba0b0d81
   - ca5846873a2e
+  - bfbfffa0fd9d
   - 9916308301da
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: checkm_qa
   owner: iuc
   revisions:
-  - 990eccfb0a18
-  - 5466420816b9
   - 82caa8ed507c
-  - 61b0b25c50cb
+  - 5466420816b9
   - 1d9365ace97d
+  - 61b0b25c50cb
+  - 990eccfb0a18
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: checkm_taxon_set
@@ -128,49 +129,49 @@ tools:
   revisions:
   - 03c18e927a7e
   - 407e50329077
-  - ee54f3c945f9
   - 7b705d847810
   - bd631c7b95e3
+  - ee54f3c945f9
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: checkm_taxonomy_wf
   owner: iuc
   revisions:
-  - c7dddac32efc
-  - 19e4e2d98ebb
-  - 6155f485de04
   - 0ea86ba426e1
   - 98731fd340c5
+  - c7dddac32efc
+  - 6155f485de04
+  - 19e4e2d98ebb
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: checkm_tetra
   owner: iuc
   revisions:
-  - 9e91bebf63b9
   - 46bc08145439
+  - 9e91bebf63b9
+  - 0061483faf7d
   - d0d9e52a46b8
   - 81af66339b05
-  - 0061483faf7d
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: checkm_tree_qa
   owner: iuc
   revisions:
   - 74767297a247
-  - 39010c7012f2
   - a99ca4bb4d1d
-  - 85f8b08034bc
   - 36ea6d5441c3
+  - 39010c7012f2
+  - 85f8b08034bc
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: checkm_tree
   owner: iuc
   revisions:
-  - 5e445adeff70
   - ce3fd529a6ec
-  - 626ab1058170
   - d030ce59f075
+  - 626ab1058170
   - 73a220a3ba41
+  - 5e445adeff70
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: collector_curve
@@ -188,8 +189,8 @@ tools:
 - name: concoct_coverage_table
   owner: iuc
   revisions:
-  - fd31cd168efc
   - 6a9c82cc3448
+  - fd31cd168efc
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: concoct_cut_up_fasta
@@ -216,8 +217,8 @@ tools:
 - name: concoct
   owner: iuc
   revisions:
-  - eae7ee167917
   - bf9938a283fa
+  - eae7ee167917
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: coverm_contig
@@ -231,168 +232,169 @@ tools:
 - name: coverm_genome
   owner: iuc
   revisions:
+  - 8c957deb8a68
   - 73b667038f46
   - c91014de79d2
-  - 8c957deb8a68
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: dada2_assigntaxonomyaddspecies
   owner: iuc
   revisions:
+  - 76d3d2b10738
   - 7c2100246a2f
-  - e0aea8e800d7
   - 1b8fda203803
-  - 5b5a7af9fbb4
-  - 9f306361a58e
-  - 3a89c3f99f3d
   - ce4bfce70e64
+  - 5b5a7af9fbb4
+  - e26caf9a3e7e
+  - 3a89c3f99f3d
   - 63f86089423e
   - 705d26fbea02
-  - 76d3d2b10738
+  - 9f306361a58e
+  - e0aea8e800d7
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: dada2_dada
   owner: iuc
   revisions:
-  - 00f5005840fa
   - 47198090501e
-  - 84fd33a60b35
-  - 18a502a9d287
-  - b35a5e8ff0fe
+  - 00f5005840fa
   - 9010b9e13dec
-  - e510329b16f0
+  - b35a5e8ff0fe
   - 96336c6a2bb7
-  - d16fa2560df4
   - 1c35dadbe76f
   - 89d11e95a9b1
+  - 18a502a9d287
+  - d16fa2560df4
+  - e510329b16f0
+  - 84fd33a60b35
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: dada2_filterandtrim
   owner: iuc
   revisions:
-  - f8b8c95bff89
-  - addaf9d22850
-  - e8768ddeba32
-  - f732237754fc
-  - 23b2d398b1af
-  - ad574c1621ac
-  - e8fba04706d3
-  - 81fc1ff02788
-  - 00e0347751b1
   - 34e55239e68b
   - a9f4a217dcd6
+  - 00e0347751b1
+  - 23b2d398b1af
+  - f8b8c95bff89
+  - e8fba04706d3
+  - addaf9d22850
+  - e8768ddeba32
+  - 81fc1ff02788
+  - f732237754fc
+  - ad574c1621ac
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: dada2_learnerrors
   owner: iuc
   revisions:
-  - 75403243703a
-  - 8c202e741d68
-  - a14a18a47c36
-  - 9e5c3d358b2c
-  - d1a003b4d2e2
-  - dd6572434618
-  - 5fe3edf19b9c
   - 04c15826a0b8
-  - 1fb4fc5e64d6
-  - 0776d824d896
+  - 8c202e741d68
   - 68129ce1c59b
+  - a14a18a47c36
+  - 1fb4fc5e64d6
+  - 5fe3edf19b9c
+  - dd6572434618
+  - d1a003b4d2e2
+  - 75403243703a
+  - 0776d824d896
+  - 9e5c3d358b2c
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: dada2_makesequencetable
   owner: iuc
   revisions:
-  - 8470de786d47
-  - d37ad8920437
-  - 43c99742158b
-  - 75c8945b0da2
   - 88677f452aea
   - 1c9b3bcd4261
-  - ebd632e95aae
-  - e96bbb9e24ea
-  - ab69311d2da2
   - 0b1ce4edabc7
+  - d37ad8920437
+  - e96bbb9e24ea
+  - ebd632e95aae
+  - 8470de786d47
   - d49e0de76bf5
+  - 43c99742158b
+  - ab69311d2da2
+  - 75c8945b0da2
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: dada2_mergepairs
   owner: iuc
   revisions:
-  - 2495262244bd
-  - 5c865a382933
+  - c920e1400f98
+  - 273b8a00c8a2
   - b4a21f7f465e
   - 646c58820267
-  - 35176674168c
-  - 273b8a00c8a2
-  - 1d75bd0595e2
   - 46680b007c51
-  - 84743da21318
   - 306a40d4bb8f
-  - c920e1400f98
+  - 35176674168c
+  - 2495262244bd
+  - 5c865a382933
+  - 84743da21318
+  - 1d75bd0595e2
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: dada2_plotcomplexity
   owner: iuc
   revisions:
   - ac72310b038a
-  - 2875d977c533
-  - aae21f831e95
   - 8daf4564ccda
-  - 9c3de011a7f2
-  - a1d29f031894
-  - 6f06d501b7e6
-  - 78faebd0879c
-  - 224abe7c80ed
-  - 32c9ea835770
   - 555ccac8a4c5
+  - 224abe7c80ed
+  - 6f06d501b7e6
+  - 32c9ea835770
+  - aae21f831e95
+  - a1d29f031894
+  - 78faebd0879c
+  - 9c3de011a7f2
+  - 2875d977c533
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: dada2_plotqualityprofile
   owner: iuc
   revisions:
-  - 7b8cb2b02978
-  - 8ff0155d0992
+  - e7c2674e01fe
+  - f947b4bb5107
   - d000854331fe
+  - a204f3983d22
   - cae017b76acb
   - d60df8727f59
-  - e7c2674e01fe
-  - 4e469b758915
   - 1b969ca2ef94
-  - a204f3983d22
+  - 4e469b758915
+  - 7b8cb2b02978
   - a58e4a43f49c
-  - f947b4bb5107
+  - 8ff0155d0992
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: dada2_removebimeradenovo
   owner: iuc
   revisions:
-  - 6bd7c48ff6ed
-  - 4efeb75704c8
-  - efe26de231ec
-  - 1bc3657cd694
-  - 6a8ed6e9caa3
   - 7136e9ab70db
-  - a6ceb91124fa
-  - 1770d188f72d
-  - 04144473e59e
   - 7f3b59dee073
+  - 04144473e59e
+  - 6a8ed6e9caa3
+  - 6bd7c48ff6ed
+  - 1770d188f72d
   - ddf5bcfde13d
+  - 1bc3657cd694
+  - efe26de231ec
+  - 4efeb75704c8
+  - a6ceb91124fa
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: dada2_seqcounts
   owner: iuc
   revisions:
-  - 9180d536e20d
-  - 213a3fda0b91
-  - a7817705348e
-  - 390bc2645138
-  - 19299bb1c6af
-  - dc4e8088b896
   - 0a1224c4b781
+  - 635ee6ce366d
+  - d943081510da
+  - dc4e8088b896
+  - 390bc2645138
+  - 9180d536e20d
   - 86d6d6cda803
   - 9058d8943303
-  - d943081510da
-  - 635ee6ce366d
+  - a7817705348e
+  - 19299bb1c6af
+  - 213a3fda0b91
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: das_tool
@@ -404,20 +406,20 @@ tools:
 - name: drep_compare
   owner: iuc
   revisions:
+  - 7f7689a53f0a
   - e5dc009367ef
   - 2168984584b5
+  - cef09cb5eaff
   - f0334664a47b
   - 372361b7e1fd
-  - 7f7689a53f0a
-  - cef09cb5eaff
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: drep_dereplicate
   owner: iuc
   revisions:
-  - f54e7b3da33c
   - 0ae93aa4f8fe
   - 9bc211a24285
+  - f54e7b3da33c
   - 8165eab19456
   - 02a3a550751a
   - 2a780211e10e
@@ -432,8 +434,8 @@ tools:
 - name: fasttree
   owner: iuc
   revisions:
-  - e7dca6f804c1
   - c7e73acfa3eb
+  - e7dca6f804c1
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: figaro
@@ -457,20 +459,20 @@ tools:
 - name: gtdbtk_classify_wf
   owner: iuc
   revisions:
-  - 65d52c693b8e
-  - dbf1798c0dcc
-  - 7209f32a9e9d
-  - 53691cc6af0f
   - f8f56dd6449f
-  - 28bc8c01b193
-  - 4d9445dff47b
-  - c30adf839acd
-  - b907a3c0434f
-  - 53a019316350
   - a68b985913ab
+  - 65d52c693b8e
+  - 7209f32a9e9d
+  - 4d9445dff47b
+  - 28bc8c01b193
   - c4db8c4de66f
+  - c30adf839acd
+  - 53a019316350
   - 5c7ba3d85a01
+  - dbf1798c0dcc
+  - b907a3c0434f
   - 30a4bdf88e14
+  - 53691cc6af0f
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: hifiasm_meta
@@ -483,8 +485,8 @@ tools:
 - name: humann2_genefamilies_genus_level
   owner: iuc
   revisions:
-  - 654548ae1357
   - 6d364c65c946
+  - 654548ae1357
   - 6c84982ee6f7
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -505,17 +507,17 @@ tools:
 - name: humann2_renorm_table
   owner: iuc
   revisions:
-  - c6676a890f50
   - b084117133af
+  - c6676a890f50
   - d77397f09da1
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: humann2_unpack_pathways
   owner: iuc
   revisions:
-  - cad93abecac9
-  - 7f208f1eb64f
   - 9704f1a3b32d
+  - 7f208f1eb64f
+  - cad93abecac9
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: humann2
@@ -533,24 +535,24 @@ tools:
 - name: humann_barplot
   owner: iuc
   revisions:
-  - 523ae8314ef5
   - 5fea25ee6275
+  - 523ae8314ef5
   - ed7f689e207b
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: humann_join_tables
   owner: iuc
   revisions:
-  - f01ca38fb6c5
   - 6d4ea607a39c
   - 6bf703133209
+  - f01ca38fb6c5
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: humann_reduce_table
   owner: iuc
   revisions:
-  - 60749924ad62
   - c6677101248e
+  - 60749924ad62
   - 6552df6efe6b
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -558,9 +560,9 @@ tools:
   owner: iuc
   revisions:
   - 31c6d107e7a5
-  - c409a495841f
-  - 8237a0f225db
   - e88b731dad59
+  - 8237a0f225db
+  - c409a495841f
   - 79706f10d680
   - 967ee92fe467
   tool_panel_section_label: Metagenomic Analysis
@@ -568,24 +570,25 @@ tools:
 - name: humann_rename_table
   owner: iuc
   revisions:
-  - b165ba436bc8
-  - 094ad9c068af
-  - d24841f5c3d2
-  - 714d5a28cc5c
   - 71ea608ddfa3
   - aabf8cfb8fef
+  - 094ad9c068af
   - 172920f67a84
+  - d24841f5c3d2
+  - b165ba436bc8
+  - 714d5a28cc5c
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: humann_renorm_table
   owner: iuc
   revisions:
-  - 4137b492233e
   - 12fb63b5f63f
-  - 2bdd84912a2b
-  - a4d7148ccee4
-  - d7e9a3c41657
+  - c3ff995d7955
   - a293a742194f
+  - d7e9a3c41657
+  - a4d7148ccee4
+  - 4137b492233e
+  - 2bdd84912a2b
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: humann_rna_dna_norm
@@ -597,22 +600,22 @@ tools:
 - name: humann_split_stratified_table
   owner: iuc
   revisions:
+  - 31232a771bcd
+  - a92c06a3afa7
+  - e2c71b852aba
   - 97f7bb0851e7
   - 6fcb8ac37a3e
-  - 64bc7acc22a9
-  - a92c06a3afa7
-  - 75bedfb2078b
-  - e2c71b852aba
-  - 31232a771bcd
   - cf87759761eb
+  - 75bedfb2078b
+  - 64bc7acc22a9
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: humann_split_table
   owner: iuc
   revisions:
   - e9d12c223a80
-  - 81c5dd1c777f
   - a5e0a1f5c6e4
+  - 81c5dd1c777f
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: humann_strain_profiler
@@ -624,24 +627,25 @@ tools:
 - name: humann_unpack_pathways
   owner: iuc
   revisions:
-  - 2d35528d2141
-  - c82508e76ad1
-  - 4033827c76b8
   - 4e5e73d03f0d
+  - 4033827c76b8
   - 080ea153677c
+  - c82508e76ad1
+  - 2d35528d2141
   - 5e5a999ffaa9
+  - 4e32fa42da5e
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: humann
   owner: iuc
   revisions:
-  - fc6c328c292f
-  - 6b7622dda516
-  - e0278f2f6612
   - c2803012bbb3
-  - 95bf7479d53c
-  - f131572be91e
+  - e0278f2f6612
   - 2cd76b089570
+  - 6b7622dda516
+  - 95bf7479d53c
+  - fc6c328c292f
+  - f131572be91e
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: interproscan5
@@ -659,8 +663,8 @@ tools:
 - name: jellyfish
   owner: iuc
   revisions:
-  - 11658afb8c87
   - b17397b17e7c
+  - 11658afb8c87
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: kegg_pathways_completeness
@@ -675,23 +679,23 @@ tools:
   owner: iuc
   revisions:
   - 65b382bf9b7c
-  - df7bcd680b4f
   - 385a965c6f87
+  - df7bcd680b4f
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: khmer_abundance_distribution
   owner: iuc
   revisions:
-  - e699e2747356
   - dea68ccbaaa4
+  - e699e2747356
   - 7624945cacd3
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: khmer_count_median
   owner: iuc
   revisions:
-  - 570505540a7b
   - b3d513c7093e
+  - 570505540a7b
   - 3d3a5a25327d
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -699,31 +703,31 @@ tools:
   owner: iuc
   revisions:
   - 1061711538c6
-  - adb3dd5a899f
   - 78ad71f8eca0
+  - adb3dd5a899f
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: khmer_filter_abundance
   owner: iuc
   revisions:
-  - d4ae72d26aec
   - 29a4d6e2ae9c
+  - d4ae72d26aec
   - b86562b4f3fd
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: khmer_filter_below_abundance_cutoff
   owner: iuc
   revisions:
-  - 19607c740d19
   - 00f7064c564b
   - 698a05471529
+  - 19607c740d19
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: khmer_normalize_by_median
   owner: iuc
   revisions:
-  - 4d23ab83ea29
   - 8c2960737cd6
+  - 4d23ab83ea29
   - b1fe2ef3d244
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -744,13 +748,13 @@ tools:
 - name: kraken2
   owner: iuc
   revisions:
-  - 20e2f64aa1fe
-  - 1a54e1867fd4
   - e150ae930235
-  - 241a78eb2935
-  - 328c607150ff
-  - cbe396d9773e
   - 4a9da2b6c2e3
+  - cbe396d9773e
+  - 241a78eb2935
+  - 1a54e1867fd4
+  - 328c607150ff
+  - 20e2f64aa1fe
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: kraken2tax
@@ -769,40 +773,40 @@ tools:
 - name: kraken_filter
   owner: devteam
   revisions:
+  - 67236d921e83
   - 5bee9adae474
   - c605203be45d
-  - 67236d921e83
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: kraken_report
   owner: devteam
   revisions:
+  - 6c09bed3444f
   - 1c677354ab18
   - 7941dd15d0a0
-  - 6c09bed3444f
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: kraken_taxonomy_report
   owner: iuc
   revisions:
   - 46c598786f28
-  - bfae8da6082c
   - 27d65c78863c
+  - bfae8da6082c
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: kraken_translate
   owner: devteam
   revisions:
-  - 8cebdc74a48f
   - f48bf782723a
+  - 8cebdc74a48f
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: kraken
   owner: devteam
   revisions:
-  - d429429e580a
   - 8ba2174315aa
   - 407507e321b3
+  - d429429e580a
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: krakentools_alpha_diversity
@@ -816,42 +820,42 @@ tools:
 - name: krakentools_beta_diversity
   owner: iuc
   revisions:
+  - 13b4ae988a8e
   - c254d75b8b67
   - 4505d7643673
-  - 13b4ae988a8e
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: krakentools_combine_kreports
   owner: iuc
   revisions:
-  - 3d2cffa2c4ab
-  - 073c867c5244
   - 59fa9d9f4e34
+  - 073c867c5244
+  - 3d2cffa2c4ab
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: krakentools_extract_kraken_reads
   owner: iuc
   revisions:
+  - f329328da134
   - 04eb022d7409
   - 4bf1e2701504
-  - f329328da134
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: krakentools_kreport2krona
   owner: iuc
   revisions:
-  - 2deaada69b14
-  - 05e78a90e02d
   - 02bbace216f2
+  - 05e78a90e02d
+  - 2deaada69b14
   - 88d274322340
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: krakentools_kreport2mpa
   owner: iuc
   revisions:
+  - fd7d3bfb0fa8
   - bb96a1e6583d
   - d33cf727ed94
-  - fd7d3bfb0fa8
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: lca_with_fishbase
@@ -877,26 +881,26 @@ tools:
 - name: mash_paste
   owner: iuc
   revisions:
-  - b761da3edc76
   - e0c0fda064eb
+  - b761da3edc76
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: mash_sketch
   owner: iuc
   revisions:
   - c73c3dfe1af8
-  - caa5e069998c
   - 3852f36e3154
-  - 43f9ca23c132
+  - caa5e069998c
   - 9de5319ad2db
+  - 43f9ca23c132
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: mash
   owner: iuc
   revisions:
-  - a6a417a2927a
-  - 86dec4abcea8
   - 22384d3d25f4
+  - 86dec4abcea8
+  - a6a417a2927a
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: maxbin2
@@ -909,44 +913,44 @@ tools:
 - name: megan_sam2rma
   owner: iuc
   revisions:
-  - ef0443c0eaba
   - 258a79a9e938
+  - ef0443c0eaba
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: merge_metaphlan_tables
   owner: iuc
   revisions:
-  - 0270541aaf46
   - 4fd3b5d8706b
+  - e073891b2afc
+  - 0270541aaf46
   - 3cc4a60615c0
   - 7f5d7b0e9884
-  - 27250f92a01a
-  - 2cff76cf35c6
   - c3e2a0805600
-  - e073891b2afc
-  - 327d9f4cc95f
-  - ba113a83ab43
-  - 80254e412cde
   - 924810daab61
+  - 80254e412cde
+  - ba113a83ab43
+  - 327d9f4cc95f
+  - 2cff76cf35c6
+  - 27250f92a01a
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: metabat2_jgi_summarize_bam_contig_depths
   owner: iuc
   revisions:
+  - 00e3b4ef7e0c
   - 45f6d77d37b7
   - 6b51b29c0147
-  - 00e3b4ef7e0c
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: metabat2
   owner: iuc
   revisions:
   - f375b4f6ef57
-  - 708abf08a626
-  - 76bc4efa1aeb
-  - a040f2dc705c
   - c63e45a190b5
+  - 708abf08a626
   - eb50e7eca3dc
+  - a040f2dc705c
+  - 76bc4efa1aeb
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: metadegalaxy_pear_stats
@@ -1012,37 +1016,37 @@ tools:
 - name: metaphlan2krona
   owner: iuc
   revisions:
-  - ebb74774457e
   - fdbd63e92b01
+  - ebb74774457e
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: metaphlan
   owner: iuc
   revisions:
-  - 1a6cdf55390f
-  - ef65b083bd0c
-  - 1a037928504c
-  - fd69c607b43f
   - 740fd2d16a28
-  - 289b3807e80c
-  - ec368db926f4
-  - a16313517e55
-  - a92a632c4d9b
-  - 1f688befbcdf
-  - b89b0765695d
+  - ef65b083bd0c
   - 2131d7dca455
-  - eca2e2e20436
-  - ff8f55893e7d
+  - fd69c607b43f
+  - 1a6cdf55390f
   - 6dee4abadccb
+  - ff8f55893e7d
+  - 1f688befbcdf
+  - ec368db926f4
+  - 289b3807e80c
+  - 1a037928504c
+  - a92a632c4d9b
   - 357e8878b7cd
+  - a16313517e55
+  - b89b0765695d
+  - eca2e2e20436
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: metawrapmg_binning
   owner: galaxy-australia
   revisions:
-  - 2a8bc1d26d06
   - e3a64a1d2a6e
   - 6f7211f93b06
+  - 2a8bc1d26d06
   - cbd58ca70eac
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
@@ -1061,13 +1065,13 @@ tools:
 - name: phyloseq_from_dada2
   owner: iuc
   revisions:
-  - 0b9d4ec77c4f
-  - 40ebae5bbe51
-  - bda00cb136ee
-  - ae4d404a8227
   - f09a7ce2f629
-  - 24488fae5b04
+  - 0b9d4ec77c4f
+  - bda00cb136ee
+  - 40ebae5bbe51
+  - ae4d404a8227
   - 6a067bbd4e16
+  - 24488fae5b04
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: phyloseq_ordination_plot
@@ -1079,35 +1083,35 @@ tools:
 - name: picrust2_add_descriptions
   owner: iuc
   revisions:
-  - 2f47a294ef49
   - 6034c3f3ecf0
-  - 61501ca24f5e
   - dbff7bb80ed8
+  - 2f47a294ef49
+  - 61501ca24f5e
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: picrust2_hsp
   owner: iuc
   revisions:
-  - 3c91845394cb
-  - 916c904ce5b4
-  - 6eafc1e01a8c
   - 3b133b8d578a
+  - 916c904ce5b4
+  - 3c91845394cb
+  - 6eafc1e01a8c
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: picrust2_metagenome_pipeline
   owner: iuc
   revisions:
-  - 4aaf5d77cf8e
-  - 741c50c6d49d
-  - 709adbfcf308
   - 415cb5d91168
+  - 741c50c6d49d
+  - 4aaf5d77cf8e
+  - 709adbfcf308
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: picrust2_pathway_pipeline
   owner: iuc
   revisions:
-  - 80c3d1d9559e
   - fe4e5e601f14
+  - 80c3d1d9559e
   - 6077821e8ae7
   - bd2e4005cb5d
   tool_panel_section_label: Metagenomic Analysis
@@ -1115,8 +1119,8 @@ tools:
 - name: picrust2_pipeline
   owner: iuc
   revisions:
-  - 540aedfc81c7
   - 323e5669975a
+  - 540aedfc81c7
   - 6353d2cee8b9
   - 2e9121c80f6a
   tool_panel_section_label: Metagenomic Analysis
@@ -1124,19 +1128,19 @@ tools:
 - name: picrust2_place_seqs
   owner: iuc
   revisions:
-  - 680fb3eb574c
   - 8aa649d6899c
-  - 2d01dd57e39d
   - 73b56418e7f4
+  - 680fb3eb574c
+  - 2d01dd57e39d
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: picrust2_shuffle_predictions
   owner: iuc
   revisions:
-  - dcb46e05dab9
   - 677f3c8db525
-  - 881f2faa5fe7
+  - dcb46e05dab9
   - 6b8cc3170a1f
+  - 881f2faa5fe7
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: picrust_categorize
@@ -1167,8 +1171,8 @@ tools:
 - name: picrust_normalize_by_copy_number
   owner: iuc
   revisions:
-  - 1ac98612c18d
   - 2e62e32d4f33
+  - 1ac98612c18d
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: picrust_predict_metagenomes
@@ -1186,11 +1190,11 @@ tools:
 - name: polypolish
   owner: iuc
   revisions:
+  - f355085dd2aa
   - 8d49a11bdedd
-  - d0b737dc7712
   - 915637bd1d1a
   - 8ef74a966b58
-  - f355085dd2aa
+  - d0b737dc7712
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: pynast
@@ -1208,12 +1212,12 @@ tools:
 - name: recentrifuge
   owner: iuc
   revisions:
-  - d4fbfd31696c
   - 2ef21eba2d01
-  - 612df2a5054f
+  - d4fbfd31696c
+  - 2db2dc0eca8c
   - 591175c0f051
   - cfb53a01abc5
-  - 2db2dc0eca8c
+  - 612df2a5054f
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: semibin_bin
@@ -1221,78 +1225,80 @@ tools:
   revisions:
   - 8428eb03a349
   - 8b054494336b
-  - 8317c7dc6407
   - b5a4fe78028c
+  - 8317c7dc6407
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: semibin_concatenate_fasta
   owner: iuc
   revisions:
-  - 88854bdaaa93
-  - df699bc58313
-  - a72b974c98a2
-  - b36a0b32caa4
   - 2c7ed948eeed
+  - b36a0b32caa4
+  - df699bc58313
+  - 88854bdaaa93
+  - a72b974c98a2
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: semibin_generate_cannot_links
   owner: iuc
   revisions:
   - a490494875c7
-  - fd17362def4f
   - c34c60fc8364
   - 25690785d69d
+  - fd17362def4f
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: semibin_generate_sequence_features
   owner: iuc
   revisions:
-  - 517069eeb0d5
-  - 8ba0c2edf3f3
   - 5005f0ab1591
+  - 8ba0c2edf3f3
+  - 517069eeb0d5
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: semibin_train
   owner: iuc
   revisions:
+  - 747593e083eb
   - 14046254799c
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: semibin
   owner: iuc
   revisions:
-  - 05e819a6ad33
   - fdb13ee4be38
+  - 05e819a6ad33
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: staramr
   owner: nml
   revisions:
+  - 4b9a8031ab74
+  - 2fd4d4c9c5c2
   - 85b2bec21695
-  - aeaa20b96ef2
-  - 3b22de20bd4b
+  - 3548a93b39c1
+  - 3725f7f2be35
   - 4d83eccf5f81
   - 15a4fff208e4
-  - 2fd4d4c9c5c2
-  - 3548a93b39c1
-  - 4b9a8031ab74
-  - be818ae858e4
-  - 3725f7f2be35
   - 141afacabcfa
+  - be818ae858e4
+  - aeaa20b96ef2
+  - 3b22de20bd4b
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: sylph_profile
   owner: bgruening
   revisions:
   - 6c1ac7640090
-  - 6d7b96dcbdab
+  - 11fb4dee7278
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: sylph_query
   owner: bgruening
   revisions:
-  - 826ba8a06889
+  - 05f1aa173ba0
   - d2a4c2cb8779
+  - 826ba8a06889
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: sylph_tax_merge
@@ -1352,9 +1358,9 @@ tools:
 - name: vsearch
   owner: iuc
   revisions:
-  - 9495df9dd6ef
-  - b3c7199d8786
   - 576963db5f1b
+  - b3c7199d8786
+  - 9495df9dd6ef
   - 010235ce52d2
   tool_panel_section_label: Metagenomic Analysis
   tool_shed_url: toolshed.g2.bx.psu.edu
