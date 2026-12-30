@@ -2,149 +2,149 @@ tools:
 - name: keras_model_builder
   owner: bgruening
   revisions:
-  - 98aeca624881
   - 66d7efc06000
+  - e4af79bffd57
+  - fe0e82a7d0ee
   - beeeda757eba
   - 0581dcfc466b
+  - 98aeca624881
   - 772e0e89fc68
-  - fe0e82a7d0ee
-  - e4af79bffd57
   - ad11e219bd5a
   tool_panel_section_label: Machine Learning
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: keras_model_config
   owner: bgruening
   revisions:
-  - 01131463df86
   - 00b2ee48b412
-  - 4d6281c141d5
-  - fb731872d453
-  - 00d1889e9ecc
   - 08b52ffcd2b4
   - f22a9297440f
   - 8a794e6d3388
+  - 00d1889e9ecc
+  - fb731872d453
+  - 4d6281c141d5
+  - 01131463df86
   tool_panel_section_label: Machine Learning
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: keras_train_and_eval
   owner: bgruening
   revisions:
   - 6ecb3d77d46e
-  - 818f9b69d8a0
-  - 19407b7f815c
+  - e1317b5502fa
+  - b6ef6d0cb6b7
   - efa16475990a
   - 31f6bf2382dc
-  - f7e7b133945f
-  - b6ef6d0cb6b7
   - f1b9a42d6809
+  - 818f9b69d8a0
   - aeee74692508
-  - e1317b5502fa
+  - 19407b7f815c
+  - f7e7b133945f
   tool_panel_section_label: Machine Learning
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: ml_visualization_ex
   owner: bgruening
   revisions:
-  - 9276346ed061
-  - 05143043ca13
-  - 5f9c0e99016f
-  - c80db5d6fd8c
-  - 72b317268335
-  - 947c2eacccb8
   - 553b147da4e9
-  - 1588f9076e32
-  - 21730620a849
+  - 05143043ca13
+  - 947c2eacccb8
+  - 72b317268335
   - 1d2a478bb514
+  - 1588f9076e32
+  - 5f9c0e99016f
+  - 21730620a849
+  - c80db5d6fd8c
+  - 9276346ed061
   tool_panel_section_label: Machine Learning
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: model_prediction
   owner: bgruening
   revisions:
-  - 29e4122c90de
-  - 1552b8cb4a94
-  - 475b5171945f
-  - 9991c4ddde14
-  - 83228baae3c5
-  - 8ef3ef591dc8
   - b6c2289292fa
-  - eae46976fbb8
-  - 3dd539570a60
+  - 8ef3ef591dc8
   - cbf36b5ec2c1
+  - 475b5171945f
+  - 3dd539570a60
+  - eae46976fbb8
+  - 9991c4ddde14
+  - 29e4122c90de
+  - 83228baae3c5
+  - 1552b8cb4a94
   tool_panel_section_label: Machine Learning
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: sklearn_ensemble
   owner: bgruening
   revisions:
-  - 841a6cc5fc58
   - f3dfa4bdf87e
+  - 53616c8b0865
   - 1a53edc4b438
   - 00f01f713c3c
-  - a07ab242b0b5
   - cab63604ca1d
-  - 6ece71719df2
-  - 0dd932943362
+  - a07ab242b0b5
+  - 841a6cc5fc58
   - 0b98933cf0f7
   - 398c7e90ded2
-  - 53616c8b0865
+  - 0dd932943362
+  - 6ece71719df2
   tool_panel_section_label: Machine Learning
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: sklearn_generalized_linear
   owner: bgruening
   revisions:
-  - 57938c2f6ef5
-  - 91c4e3331208
-  - 2fc89dcd41c8
   - fd703ccdab66
-  - dc4b5fd604a6
-  - 40f4447733b2
   - 4c5081dab096
+  - dc4b5fd604a6
   - 84dad16ed802
   - d3fe6fcc6bf4
+  - 57938c2f6ef5
+  - 40f4447733b2
+  - 91c4e3331208
   - a3495337ab56
+  - 2fc89dcd41c8
   - 927586a18553
   tool_panel_section_label: Machine Learning
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: sklearn_searchcv
   owner: bgruening
   revisions:
+  - 69c44aab684e
+  - 8eb081549c98
+  - 301e07345c93
+  - e5a5ad882f1f
+  - 36e8d6d5d01b
+  - 5023535e9f8b
+  - c6ae57f774c6
+  - f484f41ea0dd
   - 25ab6b4e376e
   - 9a01835cdead
-  - 8eb081549c98
-  - f484f41ea0dd
-  - 69c44aab684e
   - 1e2f30c440a4
-  - 36e8d6d5d01b
-  - e5a5ad882f1f
-  - c6ae57f774c6
-  - 301e07345c93
-  - 5023535e9f8b
   tool_panel_section_label: Machine Learning
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: sklearn_svm_classifier
   owner: bgruening
   revisions:
-  - b7c3e9a3b954
-  - 0630258dcf35
   - df690bb42687
-  - 02d2be90dedb
-  - 8797bedbba8e
-  - 61461e52c923
-  - f9639b488779
-  - 4aa3666b66fa
-  - de94341feadb
   - c02003b36bf8
+  - 0630258dcf35
+  - de94341feadb
+  - f9639b488779
+  - 8797bedbba8e
+  - b7c3e9a3b954
+  - 61461e52c923
+  - 02d2be90dedb
+  - 4aa3666b66fa
   - 4ed102b922cb
   tool_panel_section_label: Machine Learning
   tool_shed_url: toolshed.g2.bx.psu.edu
 - name: sklearn_to_categorical
   owner: bgruening
   revisions:
-  - f86c0419af43
-  - ec69cbe34b73
-  - 14180f9c831e
-  - 791fa244e44d
   - 89f11e2b0673
   - dd0598cb9c94
-  - 722379be2338
+  - f86c0419af43
+  - 14180f9c831e
   - 6b59e9b96071
+  - 722379be2338
   - 61634a87efc7
+  - 791fa244e44d
+  - ec69cbe34b73
   tool_panel_section_label: Machine Learning
   tool_shed_url: toolshed.g2.bx.psu.edu
